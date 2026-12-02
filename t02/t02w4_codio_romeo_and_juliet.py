@@ -20,7 +20,7 @@ def words_frequency(words):
     return count_word_occurences
 
 
-def top_n_words(freq, n=10):
+def top_n_words(freq, n):
     words_by_occurence = []  # leere liste init
     for word, occurence in freq.items():  # loops through freq um:
         words_by_occurence.append((occurence,
