@@ -1,52 +1,11 @@
-Jan
-Brüning(3.
-Dez.
-2026, 14: 26)
-if __name__ == "__main__": main()
-
-Sie(3.
-Dez.
-2026, 14: 26)
-Double
-underscore = dunder
-
-Jan
-Brüning(3.
-Dez.
-2026, 14: 27)
-country
-input
-
-Sie(3.
-Dez.
-2026, 14: 32)
-Print /
-return
-
-Instructor: Janu
-Lingeswaran(3.
-Dez.
-2026, 14: 35)
-https: // app.masterschool.com / campus / notion / fcc3a2aa492b481db350ee4597f341a9
-
-Instructor: Janu
-Lingeswaran(3.
-Dez.
-2026, 14: 43)
-Wenn
-ihr
-fertig
-seid, gerne
-hier
-im
-Chat
-melden
-mit ✅
-
-Jan
-Brüning(3.
-Dez.
-2026, 14: 54)
+#
+# Instructor: Janu
+# Lingeswaran(3.
+# Dez.
+# 2026, 14: 35)
+# https: // app.masterschool.com / campus / notion / fcc3a2aa492b481db350ee4597f341a9
+#
+#
 
 def main():
     password = get_password()
@@ -61,10 +20,11 @@ def main():
         print("It is not a strong password.")
 
 
-Alexander
-Pohlmann(3.
-Dez.
-2026, 14: 56)
+# Alexander
+# Pohlmann(3.
+# Dez.
+# 2026, 14: 56)
+#
 SYMBOLS = "!@#$%"
 
 
