@@ -1,6 +1,6 @@
 # brojects
 
-My exercises from the Python bootcamp at [Masterschool](https://www.masterschool.com/).
+My exercises from my training at MSIT (Master School Institute of Technology).
 Everything here is learning material: course exercises, code written along
 in live sessions, and small experiments. Graded projects live in their own
 repositories (see below).
