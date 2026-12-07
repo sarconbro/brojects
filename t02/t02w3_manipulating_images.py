@@ -1,14 +1,16 @@
+"""Manipulating images – exercises (Term 2, week 3).
 
+Runs only in the course environment (Runestone image module).
+https://academy.masterschool.com/ns/books/published/swe/ManipulatingImages/7-Exercises.html
+"""
 
-# https://academy.masterschool.com/ns/books/published/swe/ManipulatingImages/7-Exercises.html
-
-
-
-# 7 EXERCISES
-
-
-# 7.1 Fix 4 syntax errors in the code below so that it correctly sets the red in all pixels to 0.
 from image import *
+
+
+# %% 7.1
+# Aufgabe:
+# Fix 4 syntax errors in the code below so that it correctly sets the red in
+# all pixels to 0.
 
 # CREATE AN IMAGE FROM A FILE
 img = Image("gal2.jpg")
@@ -24,15 +26,15 @@ for p in pixelList:
     img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
+# %% 7.2
+# Aufgabe:
+# The code below makes the image have a green-blue tint. Change 1 thing in
+# order to make it have a red tint instead.
 
-# 7.2 The code below makes the image have a green-blue tint. Change 1 thing in order to make it have a red tint instead.
-
-# USE THE IMAGE LIBRARY
-from image import *
 # PICK THE IMAGE
 img = Image("puppy.jpg")
 # LOOP THROUGH THE PIXELS
@@ -44,14 +46,14 @@ for p in pixelList:
     img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.3 Fix the indention below to correctly set the red to the green, the green to the blue, and the blue to the red.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.3
+# Aufgabe:
+# Fix the indention below to correctly set the red to the green, the green to
+# the blue, and the blue to the red.
 
 # STEP 2: PICK THE IMAGE
 img = Image("beach.jpg")
@@ -74,14 +76,16 @@ for p in pixels:
     img.updatePixel(p)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.4 Fix the 5 errors in the code, so that the Red pixels get the value of the green, the green get the value of blue, and the blue get the value of the red. (The cat should look purple and gray)
+# %% 7.4
+# Aufgabe:
+# Fix the 5 errors in the code, so that the Red pixels get the value of the
+# green, the green get the value of blue, and the blue get the value of the
+# red. (The cat should look purple and gray)
 
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
 # STEP 2: PICK THE IMAGE
 img = Image("kitten.jpg")
 # STEP 3: LOOP THROUGH THE PIXELS
@@ -98,14 +102,14 @@ for p in pixels:
     # STEP 6: UPDATE THE IMAGE
     img.updatePixel(p)
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.5 Fill in the missing code on lines 9, 12, and 18 below to set the red to half the original value in all pixels in the picture.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.5
+# Aufgabe:
+# Fill in the missing code on lines 9, 12, and 18 below to set the red to half
+# the original value in all pixels in the picture.
 
 # STEP 2: PICK THE IMAGE
 img = Image("beach.jpg")
@@ -124,14 +128,15 @@ for p in pixels:
     img.updatePixel(p)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.6 Complete the code in order to set the blue value to an eighth of the green value plus an eighth of the red value.
+# %% 7.6
+# Aufgabe:
+# Complete the code in order to set the blue value to an eighth of the green
+# value plus an eighth of the red value.
 
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
 # STEP 2: PICK THE IMAGE
 img = Image("swan.jpg")
 # STEP 3: LOOP THROUGH THE PIXELS
@@ -143,18 +148,18 @@ for p in pixels:
     r = p.getRed()
     # STEP 5: MODIFY THE COLOR
     p.setBlue(((1/8) * g) + ((1/8) * r))
-    
+
     # STEP 6: UPDATE THE IMAGE
     img.updatePixel(p)
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.7 Fix the indention in the code below so that it correctly increases the red in each pixel in the picture by 1.5.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.7
+# Aufgabe:
+# Fix the indention in the code below so that it correctly increases the red in
+# each pixel in the picture by 1.5.
 
 # STEP 2: PICK THE IMAGE
 img = Image("beach.jpg")
@@ -166,21 +171,23 @@ for p in pixels:
     # STEP 4: GET THE DATA
     r = p.getRed()
 
-# STEP 5: MODIFY THE COLOR
+    # STEP 5: MODIFY THE COLOR
     p.setRed(r * 1.5);
 
     # STEP 6: UPDATE THE IMAGE
     img.updatePixel(p)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.8 This code is supposed to make the picture completely black; however, it is taking forever when it should only take a few seconds. Fix the code (without adding anything new) so that it runs in a few seconds.
+# %% 7.8
+# Aufgabe:
+# This code is supposed to make the picture completely black; however, it is
+# taking forever when it should only take a few seconds. Fix the code (without
+# adding anything new) so that it runs in a few seconds.
 
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
 # STEP 2: PICK THE IMAGE
 img = Image("motorcycle.jpg")
 
@@ -198,14 +205,14 @@ for p in pixels:
     # STEP 6: UPDATE THE IMAGE
     img.updatePixel(p)
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.9 Fix the code below to correctly set the green and blue values to 0.75 times their current values.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.9
+# Aufgabe:
+# Fix the code below to correctly set the green and blue values to 0.75 times
+# their current values.
 
 # STEP 2: PICK THE IMAGE
 img = Image("beach.jpg")
@@ -219,20 +226,21 @@ for p in pixels:
     #5 : Modify
     p.setGreen(g * 0.75)
     p.setBlue(b * 0.75)
- 
 
     # STEP 6: UPDATE THE IMAGE
     img.updatePixel(p)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.10 The code below sets all the pixels to half their original values with one for loop. Change the code so it uses 2 for loops that utilize the range function (1 for loop should be nested in the other).
+# %% 7.10
+# Aufgabe:
+# The code below sets all the pixels to half their original values with one for
+# loop. Change the code so it uses 2 for loops that utilize the range function
+# (1 for loop should be nested in the other).
 
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
 # STEP 2: PICK THE IMAGE
 img = Image("baby.jpg")
 # STEP 3: LOOP THROUGH THE PIXELS
@@ -250,12 +258,14 @@ for x in range(img.getWidth()):
         # STEP 6: UPDATE THE IMAGE
         img.setPixel(x, y, p)
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
-# 7.11 Change the following code to set the red to 0 for all pixels in the left half of the picture.
 
-from image import *
+# %% 7.11
+# Aufgabe:
+# Change the following code to set the red to 0 for all pixels in the left half
+# of the picture.
 
 # CREATE AN IMAGE FROM A FILE
 img = Image("gal2.jpg")
@@ -275,12 +285,15 @@ for x in range(halfway_x):
         img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
-# 7.12 The code below makes the whole image have a blue-green tint. Change the code so that it makes an only blue tint in the bottom left corner.
 
-from image import *
+# %% 7.12
+# Aufgabe:
+# The code below makes the whole image have a blue-green tint. Change the code
+# so that it makes an only blue tint in the bottom left corner.
+
 # CREATE AN IMAGE FROM A FILE
 img = Image("vangogh.jpg")
 # LOOP THROUGH THE PIXELS
@@ -295,13 +308,14 @@ for x in range(halfway_x):
         # UPDATE THE PIXEL
         img.updatePixel(p)
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.13 Change the code below to set the red value in the pixels in the bottom half of the picture to 0.
-
-from image import *
+# %% 7.13
+# Aufgabe:
+# Change the code below to set the red value in the pixels in the bottom half
+# of the picture to 0.
 
 # CREATE AN IMAGE FROM A FILE
 img = Image("gal2.jpg")
@@ -321,13 +335,15 @@ for x in range(img.getWidth()):
         img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.14 The code below makes the whole image seem red. Change it, so that only every 5 pixels get changed, so that it will look like a red grid.
+# %% 7.14
+# Aufgabe:
+# The code below makes the whole image seem red. Change it, so that only every
+# 5 pixels get changed, so that it will look like a red grid.
 
-from image import *
 # CREATE AN IMAGE FROM A FILE
 img = Image("guy1.jpg")
 # LOOP THROUGH THE PIXELS
@@ -341,14 +357,14 @@ for x in range(0, img.getWidth(), 5):
         # UPDATE THE IMAGE
         img.updatePixel(p)
 # SHOW THE RESULT
-    win = ImageWin(img.getWidth(),img.getHeight())
+    win = ImageWin(img.getWidth(), img.getHeight())
     img.draw(win)
 
 
-# 7.15 Change the following code into a procedure to keep only the green values in all pixels in a picture.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.15
+# Aufgabe:
+# Change the following code into a procedure to keep only the green values in
+# all pixels in a picture.
 
 def keep_only_green(img):
     # STEP 3: LOOP THROUGH THE PIXELS
@@ -359,19 +375,21 @@ def keep_only_green(img):
         p.setBlue(0)
         # STEP 6: UPDATE THE IMAGE
         img.updatePixel(p)
-        
+
 # STEP 2: PICK THE IMAGE
-img = Image("beach.jpg")      
+img = Image("beach.jpg")
 keep_only_green(img)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.16 A grayscale picture is when the red, green, and blue value of a pixel are all equal to the average of the original pixel value. Write the code to turn the left half of an image into gray scale.
-
-from image import *
+# %% 7.16
+# Aufgabe:
+# A grayscale picture is when the red, green, and blue value of a pixel are all
+# equal to the average of the original pixel value. Write the code to turn the
+# left half of an image into gray scale.
 
 # CREATE AN IMAGE FROM A FILE
 img = Image("gal2.jpg")
@@ -397,13 +415,16 @@ for x in range(halfway_x):
         img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.17 Define a procedure to negate an image. See Image_Negate_Quarter from Chapter 11 section 7 for how to create a negative of an image. Pass the image to the procedure. Do the import, create the image, call the prodecure, and show the result.
-
-from image import *
+# %% 7.17
+# Aufgabe:
+# Define a procedure to negate an image. See Image_Negate_Quarter from Chapter
+# 11 section 7 for how to create a negative of an image. Pass the image to the
+# procedure. Do the import, create the image, call the prodecure, and show the
+# result.
 
 # CREATE AN IMAGE FROM A FILE
 img = Image("gal2.jpg")
@@ -417,7 +438,6 @@ for x in range(img.getWidth()):
         r = p.getRed()
         g = p.getGreen()
         b = p.getBlue()
-        
 
         # SET RGB TO NEGATIVE
         p.setRed(255-r)
@@ -428,14 +448,14 @@ for x in range(img.getWidth()):
         img.updatePixel(p)
 
 # SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# 7.18 Write code that takes the top half of an image and replicates it in the bottom half.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.18
+# Aufgabe:
+# Write code that takes the top half of an image and replicates it in the
+# bottom half.
 
 def top_half_replica(img):
     # STEP 3: LOOP THROUGH THE PIXELS
@@ -446,22 +466,22 @@ def top_half_replica(img):
             p = img.getPixel(x, y)
             # STEP 6: MODIFY THE IMAGE
             img.setPixel(x, halfway + y, p)
-    
+
 # STEP 2: PICK THE IMAGE
-img = Image("../_static/vangogh.jpg")       
+img = Image("../_static/vangogh.jpg")
 
-
-top_half_replica(img)    
-
+top_half_replica(img)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
-# 7.19 Write a procedure to mirror an image from left to right around a vertical line in the middle of the image. Pass the image to the procedure. Do the import, create the image, call the prodecure, and show the result.
 
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.19
+# Aufgabe:
+# Write a procedure to mirror an image from left to right around a vertical
+# line in the middle of the image. Pass the image to the procedure. Do the
+# import, create the image, call the prodecure, and show the result.
 
 def mirror_left_to_right(img):
     # STEP 3: LOOP THROUGH THE PIXELS
@@ -472,21 +492,20 @@ def mirror_left_to_right(img):
             p = img.getPixel(x, y)
             # STEP 6: MODIFY THE IMAGE
             img.setPixel(img.getWidth() - 1 - x, y, p)
-    
+
 # STEP 2: PICK THE IMAGE
-img = Image("../_static/vangogh.jpg")       
-       
+img = Image("../_static/vangogh.jpg")
+
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 mirror_left_to_right(img)
 
 
-# 7.20 Write code that flips the image across a horizontal line.
-
-# STEP 1: USE THE IMAGE LIBRARY
-from image import *
+# %% 7.20
+# Aufgabe:
+# Write code that flips the image across a horizontal line.
 
 def flip_horizontal(img):
     # STEP 3: LOOP THROUGH THE PIXELS
@@ -499,25 +518,12 @@ def flip_horizontal(img):
             # STEP 6: MODIFY THE IMAGE
             img.setPixel(x, y, bottom_pixel)
             img.setPixel(x, img.getHeight()-1-y, top_pixel)
-    
+
 # STEP 2: PICK THE IMAGE
-img = Image("../_static/vangogh.jpg")       
+img = Image("../_static/vangogh.jpg")
 
-
-flip_horizontal(img)    
-
+flip_horizontal(img)
 
 # STEP 7: SHOW THE RESULT
-win = ImageWin(img.getWidth(),img.getHeight())
+win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
-
-
-
-
-
-
-
-
-
-
-
