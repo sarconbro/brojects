@@ -1,3 +1,6 @@
+"""Top 5 grades – sorting with nested functions (Term 1, week 3)."""
+
+
 def main():
     def top_5_grades(grades):
         result = sorted(grades, reverse=True)
