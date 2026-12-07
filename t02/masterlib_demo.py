@@ -4,19 +4,23 @@
 Drafts at the end are unfinished and do not run as is.
 """
 
-import random
-from statistics import median
 
-import masterlib
-import datetime as dt
 #import math
+
+
+
 
 
 # %% masterlib und random
 
+import random
+import masterlib
+
+
 def main():
     print("Welcome to my random number generator!")
     print(random.randint(0, 9))
+
 
 if __name__ == '__main__':
     main()
@@ -27,6 +31,8 @@ print(masterlib.sum_of_nums(1,2,3,4))
 
 
 # %% datetime
+
+import datetime as dt
 
 print(dt.date.today())
 print(dt.datetime.now())
@@ -42,10 +48,13 @@ print(d_since_birth.days)
 
 # %% Median
 
+from statistics import median
+
 grades = [50, 20, 35, 40, 100, 5, 85, 75, 12, 10, 5, 3, 100]
 
 median(grades)
 print(median(grades))
+
 
 def find_median(grades):
     sorted_grades = sorted(grades)
@@ -54,10 +63,13 @@ def find_median(grades):
     else:
         return sorted_grades[len(sorted_grades) // 2 - 1]
 
+
 print(find_median(grades))
 
 
 # %% Lee: Wochentag und Stunden
+
+import datetime as dt
 
 lee_birthdate = dt.datetime(2001, 7, 4)
 print(lee_birthdate.strftime('%A'))
@@ -72,6 +84,8 @@ print(f'{timedelta.seconds / 60} hours since Lee was born.')
 def add(a,b):
     total = a+b
     return total
+
+
 my_var = 11
 print(add(my_var,3))
 
@@ -91,12 +105,15 @@ def get_employee_name():
     name = input("What's your name?")
     return name
 
+
 def greet_employee(name):
     print(f'Hey {name}, welcome this stay-hired or get-fired simulator!')
+
 
 def  get_employee_salary():
     salary = int(input('What is your salary?'))
     return employee_salary
+
 
 def hr_analysis():
     employee_name = get_employee_name()
@@ -105,17 +122,20 @@ def hr_analysis():
     print(f'{employee_name} has a salary of {employee_salary} €')
     return employee_name, employee_salary
 
+
 def hr_decision(employee_name, employee_salary, treshold_score):
     if performance < tresh:
         print(f"Hey {employee_name}, your ass is fired. Bye.")
     else:
         print(f"Close call, {employee_name}, your salary of {employee_salary} is low enough to make up for your subpar performance, so we'll fire you another day.")
 
+
 def main():
     employee_name, salary = hr_analysis()
     performance_score = float(input("Whats the performance score?"))
     treshold_score = 0,5
     hr_decision(employee_name, employee_salary, performance_score, treshold_score)
+
 
 main()
 
@@ -142,6 +162,7 @@ def dashboard(user):
     print(f"Welcome, {user['username']}!")
     print(f"Balance: ${user['balance']:.2f}")
 
+
 def main():
     init_database()
     seed_demo_data()
@@ -152,6 +173,7 @@ def main():
         print('Login failed.')
         return
     dashboard(user)
+
 
 if __name__ == '__main__':
     main()

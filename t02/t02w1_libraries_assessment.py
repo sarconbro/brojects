@@ -3,15 +3,15 @@
 Exercises: random, math, median, datetime.
 """
 
-import datetime
-import math
-import random
-from statistics import median
+
+
 
 
 # %% 1 – Zufallszahlen
 # Aufgabe:
 # Use a for statement to print 10 random numbers.
+
+import random
 
 for _ in range(10):
     print(random.randint(1, 10))
@@ -21,6 +21,8 @@ for _ in range(10):
 # Aufgabe:
 # Write a program that calculates the value of 8 factorial (8!) using the
 # math module, and assigns the answer to the variable answer.
+
+import math
 
 answer = math.factorial(8)
 
@@ -57,6 +59,8 @@ print(find_median(grades))
 
 # %% 3 – Alternative: statistics.median
 
+from statistics import median
+
 print(median(grades))
 
 
@@ -64,6 +68,8 @@ print(median(grades))
 # Aufgabe:
 # Lee was born in July 4, 2001. With the given datetime object representing
 # that date, print the weekday in which Lee was born.
+
+import datetime
 
 lee_birthdate = datetime.datetime(2001, 7, 4)
 print(lee_birthdate.strftime('%A'))
@@ -76,6 +82,8 @@ print(lee_birthdate.strftime('%A'))
 # hours in the following format: "X hours since Lee was born."
 #
 # TIP: First calculate the seconds.
+
+import datetime
 
 lee_birthdate = datetime.datetime(2001, 7, 4, 14, 30)
 

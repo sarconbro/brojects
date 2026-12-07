@@ -1,8 +1,7 @@
 """Exceptions – try/except, finally, raising exceptions (Term 3, week 1)."""
 
-import datetime
-import math
-import random
+
+
 
 
 # %% Harvard-Video: get_int (Endergebnis)
@@ -140,6 +139,9 @@ program_survived = True
 # After that, print “Finished” in all cases (using finally).
 #
 # Note: change only the logic in the main function.
+
+import random
+
 
 def crashes_half_of_the_time():
     # Could be zero or one, so will be True half of the times
@@ -348,6 +350,9 @@ if __name__ == "__main__":
 # that it raises a TypeError object when the parameter is non-int. Catch the
 # exception in the main function and print "Error!"
 
+import math
+
+
 def is_prime(number):
     if not isinstance(number, int):
         raise TypeError("Error!")
@@ -380,6 +385,9 @@ if __name__ == "__main__":
 # Note: an invalid input, in this case, could be a number like 40 for a month,
 # or something that is not a number.
 
+import datetime
+
+
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)
     return date_obj.strftime("%A")
@@ -401,6 +409,9 @@ program_survived = True
 # Change the program for last exercise so that it will keep asking for user
 # input until the user has entered values that do not cause an exception to be
 # raised by the function which_day. Hint: Use a while loop here.
+
+import datetime
+
 
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)
@@ -424,6 +435,9 @@ program_survived = True
 # function called safe_which_day that calls which_day and handles any exception
 # thrown by it. If exception was raised, the safe function will just return an
 # empty string.
+
+import datetime
+
 
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)

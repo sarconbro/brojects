@@ -4,7 +4,9 @@ Exercises: sacks of gold, escape, bad luck, common names, warehouse,
 average grade, 5 km run.
 """
 
-from statistics import median
+
+
+
 
 # %% Säcke voller Gold
 

@@ -4,7 +4,8 @@
 Boolean functions: classwork with Erik Hölzel, 17.11.2026.
 """
 
-import math
+
+
 
 
 # %% 0 – combine
@@ -75,6 +76,9 @@ print(factorial(5))
 # %% 4 – Alternative mit math
 # Lazar hat math importiert, das ist keine built-in function – ein bisschen
 # geschummelt :D
+
+import math
+
 
 def factorial(n):
     return math.factorial(n)
