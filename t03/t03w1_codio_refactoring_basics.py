@@ -1,3 +1,7 @@
+SMALLEST_PRIME = 2  # smallest prime number, Goldbach range start
+SMALLEST_GOLDBACH_NUMBER = 4  # smallest even number valid for Goldbach
+
+
 def get_number_to_check_for_prime_sum():
     """Ask for integer, return None if input is q."""
     while True:
@@ -6,9 +10,10 @@ def get_number_to_check_for_prime_sum():
             return None
         try:
             number = int(answer)
-            return number
         except ValueError:
             print('Goldbach\'s Conjecture only accepts integer numbers')
+        else:
+            return number
 
 
 def is_even(number):
@@ -18,7 +23,7 @@ def is_even(number):
 
 def get_range(number):
     """Return start and end of the range from 2 to number - 1."""
-    start = 2
+    start = SMALLEST_PRIME
     end = number - 1
     return start, end
 
@@ -60,7 +65,7 @@ def main():
         if number is None:
             print('Bye!')
             break
-        if number > 2 and is_even(number):
+        if number >= SMALLEST_GOLDBACH_NUMBER and is_even(number):
             start, _ = get_range(number)
             # no double prime pairs so range end is only first half
             end_of_first_half = number // 2 + 1
