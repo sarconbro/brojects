@@ -1,5 +1,8 @@
 """While loops – live session 26.11.2026 (Term 2).
 
+Instructor: Fares Ben Halima
+Session: Iterating patterns with Lists
+
 Exercises: even number, four odd numbers, restaurant menu, e-mail check.
 """
 

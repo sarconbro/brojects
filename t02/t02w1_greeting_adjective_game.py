@@ -1,4 +1,4 @@
-"""Greeting adjective game – live session 04.11.2026 (Term 2)."""
+"""Greeting adjective game (Term 2, week 1)."""
 
 
 def main():

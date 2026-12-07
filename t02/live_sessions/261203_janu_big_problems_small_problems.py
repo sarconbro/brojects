@@ -1,5 +1,6 @@
 """Big problems, small problems – live session 03.12.2026 (Term 2).
 
+Instructor: Janu Lingeswaran
 Breaking a password check into small functions.
 https://app.masterschool.com/campus/notion/fcc3a2aa492b481db350ee4597f341a9
 """

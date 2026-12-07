@@ -1,5 +1,8 @@
 """For loops – live session 26.11.2026 (Term 2).
 
+Instructor: Fares Ben Halima
+Session: Iterating patterns with Lists
+
 Exercises: sacks of gold, escape, bad luck, common names, warehouse,
 average grade, 5 km run.
 """

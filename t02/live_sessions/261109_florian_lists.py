@@ -1,5 +1,7 @@
 """Listen – Bibliothek, live session 09.11.2026 (Term 2).
 
+Instructor: Florian Vogel
+
 Aufgabe:
 Du verwaltest eine kleine Bibliothek mit Büchern. Du musst mehrere
 Operationen durchführen, um deine Sammlung zu aktualisieren und eine
