@@ -1,6 +1,6 @@
 """Conditionals and logical operators – live session 27.10.2026 (Term 1).
 
-Instructor: Nenad
+Instructor: Nenad Kalicanin
 """
 
 

@@ -96,7 +96,7 @@ print(my_list)
 
 
 # %% Entwurf: Employee check (unfertig)
-# Fertige Version: nenad_employee_check.py
+# Fertige Version: live_sessions/261118_nenad_employee_check.py
 
 # def check_if_fired(name, salary, performance, thresh=0.5)
 

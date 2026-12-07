@@ -1,4 +1,6 @@
-"""Functions – exercises with Daniel Lazarev (Term 2, week 2).
+"""For loops – live session 19.11.2026 (Term 2).
+
+Instructor: Daniel Lazarev
 
 Exercises: name printer, vowel counter, passed or failed.
 """

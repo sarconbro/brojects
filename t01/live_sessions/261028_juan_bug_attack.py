@@ -1,6 +1,6 @@
 """Bug attack – live session 28.10.2026 (Term 1).
 
-Instructor: Juan
+Instructor: Juan Bavaresco
 Finding bugs with print statements.
 """
 

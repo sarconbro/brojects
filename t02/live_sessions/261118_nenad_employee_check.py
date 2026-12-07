@@ -1,4 +1,6 @@
-"""Employee check – exercise with Nenad (Term 2).
+"""Employee check – live session 18.11.2026 (Term 2).
+
+Instructor: Nenad Kalicanin
 
 Data: name, age, salary, is_fired, performance_score, threshold_score.
 An employee is fired if performance_score < threshold_score.
