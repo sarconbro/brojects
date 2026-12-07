@@ -1,9 +1,12 @@
-/.DS_Store
-/.idea
-/.venv
-/.venv/
+# Editor und Umgebung
+.idea/
+.venv/
 venv/
-/.idea/
+.env
+
+# Python und macOS
 __pycache__/
 .DS_Store
-.env
+
+# Nur lokal: Vortragsmaterial, nicht Teil des Lehrplans
+t01/261029_romik_chrome_extension/
