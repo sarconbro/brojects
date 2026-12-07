@@ -1,138 +1,170 @@
-# # endresult code of harvard video
-#
-# def main ():
-#     x = get_int('What\'s x?')
-#     print(f'x is {x}')
-#
-# def get_int(prompt):
-#     while True:
-#         try:
-#             return int(input(prompt))
-#         except ValueError:
-#             pass
-# main()
-#
-# #___
-# # see in in real time
-#
-# try:
-#     items = ['a', 'b']
-#     third = items[2]
-#     print('This won\'t print')
-# except IndexError:
-#     print('got an error but we caught it!')
-#
-#
-# # printing exception information
-#
-# try:
-#     items = ['a', 'b']
-#     third = items[2]
-#     print('This won\'t print')
-# except IndexError:
-#     pass
-#
-# # cathcin all exception types
-#
-# try:
-#     items = ['a', 'b']
-#     third = items[2]
-# except Exception:
-#     print('got an error but we caught it!')
-#
-# # handling multiple types
-#
-# try:
-#     user_input = int(input('Enter your age:'))
-#     new_var = user_input + 'string'
-# except ValueError:
-#     print('ValueError! Maybe you typed a string instead of a number?')
-#
-#
-# try:
-#     user_input = int(input('Enter your age:'))
-#     new_var = user_input + 'string'
-# except ValueError:
-#     print('ValueError! Maybe you typed a string instead of a number?')
-# except Exception as e:
-#     print(f'got an error but we caught it: {e}')
-#
-# # 1. Below, we have provided code that does not run. Please fix the try/except clause so the code runs without errors, but don’t use the general exception object here! If the program reached line 10, it means you saved it from crashing!
-#
-# dict_students = { 485 : "Geroge Stan",
-#                   159 : "Jan Inno",
-#                   867 : "Harry Alli",
-#                   787 : "Anne Son"
-#                 }
-# try:
-#    print(dict_students["Harry"])
-# except KeyError:
-#    print("Error getting student's name")
-#    program_survived = True  # If True, it means we didn't crash!
-#
-#
-# # 2. Run the code below and add a try/except clause to catch the Exception that is being thrown. In the except statement, take the exception variable and print it to the screen to show information.
-#
-# dict_students = {
-#     485: "Geroge Stan",
-#     159: "Jan Inno",
-#     867: "Harry Alli",
-#     787: "Anne Son",
-# }
-# try:
-#     dict_students.append(852)
-# except AttributeError as e:
-#     print(f"Got an AttributeError, you cant do that bitch: {e}")
-#
-# program_survived = True
-#
-# # 3. In the code below, we ask the user to type an ID number of a student. Use exception handling to take care of 2 cases:
-# # a) The user enters a non existing key
-# # b) The user enters a string instead of a number.
-#
-# dict_students = {
-#     485: "Geroge Stan",
-#     159: "Jan Inno",
-#     867: "Harry Alli",
-#     787: "Anne Son",
-# }
-# try:
-#     student_id = int(input("Please enter a student ID:"))
-#     print(dict_students[student_id])
-# except KeyError:
-#     print("Girl there is no student ID like that")
-# except ValueError:
-#     print("You might wanna try that with a number, not a string, duh")
-#
-# program_survived = True
-#
-# # 1. The following function crashed about half of the times it is executed.
-# # Update the main function so that is calls the function, but doesn’t crash. After that, print “Finished” in all cases (using finally).
-# #
-# # Note: change only the logic in the main function.
-#
-# import random
-#
-#
-# def crashes_half_of_the_time():
-#     if random.randrange(2):  # Could be zero or one, so will be True half of the times
-#         "cat" + 2
-#
-#
-# def main():
-#     try:
-#         crashes_half_of_the_time()
-#     except Exception:
-#         pass
-#     finally:
-#         print('Finished')
-#
-#
-# if __name__ == "__main__":
-#     main()
+"""Exceptions – try/except, finally, raising exceptions (Term 3, week 1)."""
+
+import datetime
+import math
+import random
 
 
-# 2. The following code throws exceptions everywhere. Even the code in the except does. Add a print statement that will always get executed with the output “Cleaning up…”.
+# %% Harvard-Video: get_int (Endergebnis)
+
+def main():
+    x = get_int('What\'s x?')
+    print(f'x is {x}')
+
+
+def get_int(prompt):
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            pass
+
+
+main()
+
+
+# %% Try/except – IndexError abfangen
+
+try:
+    items = ['a', 'b']
+    third = items[2]
+    print('This won\'t print')
+except IndexError:
+    print('got an error but we caught it!')
+
+
+# %% Try/except – Printing exception information
+
+try:
+    items = ['a', 'b']
+    third = items[2]
+    print('This won\'t print')
+except IndexError:
+    pass
+
+
+# %% Try/except – Catching all exception types
+
+try:
+    items = ['a', 'b']
+    third = items[2]
+except Exception:
+    print('got an error but we caught it!')
+
+
+# %% Try/except – Handling multiple types
+
+try:
+    user_input = int(input('Enter your age:'))
+    new_var = user_input + 'string'
+except ValueError:
+    print('ValueError! Maybe you typed a string instead of a number?')
+
+
+# %% Try/except – Handling multiple types mit Exception as e
+    user_input = int(input('Enter your age:'))
+    new_var = user_input + 'string'
+except ValueError:
+    print('ValueError! Maybe you typed a string instead of a number?')
+except Exception as e:
+    print(f'got an error but we caught it: {e}')
+
+
+# %% Try/except 1 – KeyError
+# Aufgabe:
+# Below, we have provided code that does not run. Please fix the try/except
+# clause so the code runs without errors, but don’t use the general exception
+# object here! If the program reached line 10, it means you saved it from
+# crashing!
+
+dict_students = {485: "Geroge Stan",
+                 159: "Jan Inno",
+                 867: "Harry Alli",
+                 787: "Anne Son"
+                 }
+try:
+    print(dict_students["Harry"])
+except KeyError:
+    print("Error getting student's name")
+    program_survived = True  # If True, it means we didn't crash!
+
+
+# %% Try/except 2 – Exception ausgeben
+# Aufgabe:
+# Run the code below and add a try/except clause to catch the Exception that is
+# being thrown. In the except statement, take the exception variable and print
+# it to the screen to show information.
+
+dict_students = {
+    485: "Geroge Stan",
+    159: "Jan Inno",
+    867: "Harry Alli",
+    787: "Anne Son",
+}
+try:
+    dict_students.append(852)
+except AttributeError as e:
+    print(f"Got an AttributeError, you cant do that bitch: {e}")
+
+program_survived = True
+
+
+# %% Try/except 3 – KeyError und ValueError
+# Aufgabe:
+# In the code below, we ask the user to type an ID number of a student. Use
+# exception handling to take care of 2 cases:
+# a) The user enters a non existing key
+# b) The user enters a string instead of a number.
+
+dict_students = {
+    485: "Geroge Stan",
+    159: "Jan Inno",
+    867: "Harry Alli",
+    787: "Anne Son",
+}
+try:
+    student_id = int(input("Please enter a student ID:"))
+    print(dict_students[student_id])
+except KeyError:
+    print("Girl there is no student ID like that")
+except ValueError:
+    print("You might wanna try that with a number, not a string, duh")
+
+program_survived = True
+
+
+# %% Finally 1 – crashes_half_of_the_time
+# Aufgabe:
+# The following function crashed about half of the times it is executed.
+# Update the main function so that is calls the function, but doesn’t crash.
+# After that, print “Finished” in all cases (using finally).
+#
+# Note: change only the logic in the main function.
+
+def crashes_half_of_the_time():
+    # Could be zero or one, so will be True half of the times
+    if random.randrange(2):
+        "cat" + 2
+
+
+def main():
+    try:
+        crashes_half_of_the_time()
+    except Exception:
+        pass
+    finally:
+        print('Finished')
+
+
+if __name__ == "__main__":
+    main()
+
+
+# %% Finally 2 – Cleaning up
+# Aufgabe:
+# The following code throws exceptions everywhere. Even the code in the except
+# does. Add a print statement that will always get executed with the output
+# “Cleaning up…”.
 
 try:
     crazy_thing_to_do = 20 / 0
@@ -144,7 +176,8 @@ except Exception:
 finally:
     print('Cleaning up…')
 
-# 6. exception don'ts
+
+# %% Exception don'ts (Beispiel aus dem Kurs)
 
 def connect_to_db():
     """ Connect to the database.
@@ -183,8 +216,11 @@ def main():
         print("Not connected, nothing to do here!")
 
 
-# listener loop with exceptions
-# 1. Below, we have provided code that uses the listener pattern, but it could crash given the wrong name. Without using a if name in swimmers condition (which we normally would here), try to make this program crash-proof.
+# %% Listener loop with exceptions 1 – swimmers
+# Aufgabe:
+# Below, we have provided code that uses the listener pattern, but it could
+# crash given the wrong name. Without using a if name in swimmers condition
+# (which we normally would here), try to make this program crash-proof.
 
 swimmers = {
     "Manuel": 4,
@@ -210,14 +246,15 @@ name = get_swimmer_name()
 print(f"{name} has {swimmers[name]} medals!")
 
 
-# 8. raising exceptions
+# %% Raising exceptions – average (Beispiel)
 
 def average(nums):
     if not type(nums) is list:
         raise TypeError("Given parameter is not a list!")
-    if (len(nums) == 0):
+    if len(nums) == 0:
         raise ValueError("Can't calcaulate average of an empty list!")
     return sum(nums) / len(nums)
+
 
 try:
     print(average("cat"))
@@ -226,7 +263,12 @@ except ValueError as e:
 except TypeError as e:
     print(e)
 
-# 1. The following function returns True if small is a substring of big. Make it throw an Exception when one of the strings is empty. The exception text should be Error! empty string found.
+
+# %% Raising exceptions 1 – is_substring
+# Aufgabe:
+# The following function returns True if small is a substring of big. Make it
+# throw an Exception when one of the strings is empty. The exception text
+# should be Error! empty string found.
 
 def is_substring(small, big):
     if len(small) == 0 or len(big) == 0:
@@ -241,7 +283,11 @@ except Exception as e:
     print(e)
 
 
-# 2. The following function converts a given text to Capital case. Change the function so that it raises an error when given a parameter that is not of type str. The error text should be Error, wrong type sent!.
+# %% Raising exceptions 2 – make_capital
+# Aufgabe:
+# The following function converts a given text to Capital case. Change the
+# function so that it raises an error when given a parameter that is not of
+# type str. The error text should be Error, wrong type sent!.
 
 def make_capital(text):
     if type(text) is not str:
@@ -256,8 +302,12 @@ try:
 except Exception as e:
     print(e)
 
-# 9 chapter assessment
-# 1. This program is causing an exception to be raised, however there is a problem with the try-except syntax. Place a pass keyword so that program doesn’t throw an error.
+
+# %% Chapter assessment 1 – pass
+# Aufgabe:
+# This program is causing an exception to be raised, however there is a problem
+# with the try-except syntax. Place a pass keyword so that program doesn’t
+# throw an error.
 
 nums = [1, 3, 5]
 try:
@@ -268,7 +318,11 @@ except:
 program_survived = True
 
 
-# 2. The function average may raise an unhandled exception. Change the main function, so that you are protected from unexpected termination. If the function has raised an error, print “Error!” to the screen.
+# %% Chapter assessment 2 – average
+# Aufgabe:
+# The function average may raise an unhandled exception. Change the main
+# function, so that you are protected from unexpected termination. If the
+# function has raised an error, print “Error!” to the screen.
 
 def average(numbers):
     return sum(numbers) / len(numbers)
@@ -285,10 +339,14 @@ def main():
 if __name__ == "__main__":
     main()
 
-# 3. The following function checks if a number is prime. For example, if we pass the number 8 we will get False as a return value. But it also returns False for float numbers like 4.5, which doesn’t make sense! Fix the function so that it raises a TypeError object when the parameter is non-int. Catch the exception in the main function and print "Error!"
 
-import math
-
+# %% Chapter assessment 3 – is_prime
+# Aufgabe:
+# The following function checks if a number is prime. For example, if we pass
+# the number 8 we will get False as a return value. But it also returns False
+# for float numbers like 4.5, which doesn’t make sense! Fix the function so
+# that it raises a TypeError object when the parameter is non-int. Catch the
+# exception in the main function and print "Error!"
 
 def is_prime(number):
     if not isinstance(number, int):
@@ -310,13 +368,17 @@ def main():
 if __name__ == "__main__":
     main()
 
-# 4. The function which_day gets 3 parameters - day, month, and year - and returns the day of the week of the given date. However, it may raise an exception when given invalid input.
-# Try to protect your code from terminating. If the user entered invalid input, print “Error!”.
+
+# %% Chapter assessment 4 – which_day
+# Aufgabe:
+# The function which_day gets 3 parameters - day, month, and year - and returns
+# the day of the week of the given date. However, it may raise an exception
+# when given invalid input.
+# Try to protect your code from terminating. If the user entered invalid input,
+# print “Error!”.
 #
-# Note: an invalid input, in this case, could be a number like 40 for a month, or something that is not a number.
-
-import datetime
-
+# Note: an invalid input, in this case, could be a number like 40 for a month,
+# or something that is not a number.
 
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)
@@ -331,13 +393,14 @@ try:
 except Exception:
     print("Error!")
 
-
 program_survived = True
 
-# 5. Change the program for last exercise so that it will keep asking for user input until the user has entered values that do not cause an exception to be raised by the function which_day. Hint: Use a while loop here.
 
-import datetime
-
+# %% Chapter assessment 5 – which_day mit while (noch nicht umgesetzt)
+# Aufgabe:
+# Change the program for last exercise so that it will keep asking for user
+# input until the user has entered values that do not cause an exception to be
+# raised by the function which_day. Hint: Use a while loop here.
 
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)
@@ -352,13 +415,15 @@ try:
 except Exception:
     print("Error!")
 
-
 program_survived = True
 
-# 6 6. Let’s try another approach for using the function which_day. Create a wrapper function called safe_which_day that calls which_day and handles any exception thrown by it. If exception was raised, the safe function will just return an empty string.
 
-import datetime
-
+# %% Chapter assessment 6 – safe_which_day
+# Aufgabe:
+# Let’s try another approach for using the function which_day. Create a wrapper
+# function called safe_which_day that calls which_day and handles any exception
+# thrown by it. If exception was raised, the safe function will just return an
+# empty string.
 
 def which_day(day, month, year):
     date_obj = datetime.date(year, month, day)
@@ -375,4 +440,3 @@ def safe_which_day(day, month, year):
 print(safe_which_day(31, 31, 2000))
 
 program_survived = True
-
