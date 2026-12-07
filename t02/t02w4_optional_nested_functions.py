@@ -1,3 +1,8 @@
+"""Nested functions – triangle and multiplication table (Term 2, week 4,
+optional).
+"""
+
+
 def print_line(length):
     for j in range(1, length):
         print(j, end=" ")

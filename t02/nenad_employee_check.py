@@ -1,8 +1,9 @@
-####### Name , Age, Salary, is_fired, performance_score , threshold_score
-#### is_fired -> highest Salary , lowest performance
-#### is_fired -> performance_score < threshold_score
+"""Employee check – exercise with Nenad (Term 2).
 
-# def check_if_fired(name, salary, performance, thresh=0.5)
+Data: name, age, salary, is_fired, performance_score, threshold_score.
+An employee is fired if performance_score < threshold_score.
+"""
+
 
 def get_employee_name():
     name = input('what is your name, please type in the terminal below ')
@@ -27,20 +28,23 @@ def hr_analysis():
 
 
 def hr_decision(employee_name, employee_salary, employee_score,
-                threshold_score):  ## Bitte, dachte du wolltest die gleichen verwenden wie oben :) - Julian :D // danke für die Erklärung & zoorriiiiii
+                threshold_score):
     if employee_score < threshold_score:
-        print(
-            f"You are fired  dear {employee_name} with your salary {employee_salary} and your performance {employee_score} due to the threshold of {threshold_score} ")
+        print(f"You are fired  dear {employee_name} with your salary "
+              f"{employee_salary} and your performance {employee_score} "
+              f"due to the threshold of {threshold_score} ")
     else:
-        print(
-            f"You survived another month dear {employee_name} with your salary {employee_salary} and your performance {employee_score} ")
+        print(f"You survived another month dear {employee_name} with your "
+              f"salary {employee_salary} and your performance "
+              f"{employee_score} ")
 
 
 def main():
     employee_name, employee_salary = hr_analysis()
     perfomance_score = float(input("performance_score?"))
     threshold_score = 0.5
-    hr_decision(employee_name, employee_salary, perfomance_score, threshold_score)
+    hr_decision(employee_name, employee_salary, perfomance_score,
+                threshold_score)
 
 
 main()

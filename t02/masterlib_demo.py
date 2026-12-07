@@ -1,3 +1,9 @@
+"""Scratchpad: using masterlib, datetime, statistics, plus drafts
+(Term 2).
+
+Drafts at the end are unfinished and do not run as is.
+"""
+
 import random
 from statistics import median
 
@@ -5,6 +11,8 @@ import masterlib
 import datetime as dt
 #import math
 
+
+# %% masterlib und random
 
 def main():
     print("Welcome to my random number generator!")
@@ -17,6 +25,9 @@ print(masterlib.sum_of_digits(11111111111111111111111))
 
 print(masterlib.sum_of_nums(1,2,3,4))
 
+
+# %% datetime
+
 print(dt.date.today())
 print(dt.datetime.now())
 
@@ -28,6 +39,8 @@ print(d_since_birth.days)
 #calc = math.factorial(8)
 #print(calc)
 
+
+# %% Median
 
 grades = [50, 20, 35, 40, 100, 5, 85, 75, 12, 10, 5, 3, 100]
 
@@ -43,6 +56,9 @@ def find_median(grades):
 
 print(find_median(grades))
 
+
+# %% Lee: Wochentag und Stunden
+
 lee_birthdate = dt.datetime(2001, 7, 4)
 print(lee_birthdate.strftime('%A'))
 
@@ -50,6 +66,8 @@ lee_birthdate = dt.datetime(2001, 7, 4, 14, 30)
 timedelta = dt.datetime.now() - lee_birthdate
 print(f'{timedelta.seconds / 60} hours since Lee was born.')
 
+
+# %% add und append
 
 def add(a,b):
     total = a+b
@@ -63,12 +81,8 @@ print(my_list.append(99))
 print(my_list)
 
 
-#########
-
-
-####### Name , Age, Salary, is_fired, performance_score , threshold_score
-#### is_fired -> highest Salary , lowest performance
-#### is_fired -> performance_score < threshold_score
+# %% Entwurf: Employee check (unfertig)
+# Fertige Version: nenad_employee_check.py
 
 # def check_if_fired(name, salary, performance, thresh=0.5)
 
@@ -106,53 +120,7 @@ def main():
 main()
 
 
-####### Name , Age, Salary, is_fired, performance_score , threshold_score
-#### is_fired -> highest Salary , lowest performance
-#### is_fired -> performance_score < threshold_score
-
-# def check_if_fired(name, salary, performance, thresh=0.5)
-
-def get_employee_name():
-    name = input('what is your name, please type in the terminal below ')
-    return name
-
-
-def greet_employee(name):
-    print(f"Greetings {name}")
-
-
-def get_employee_salary():
-    salary = int(input("Please enter your salary!"))
-    return salary
-
-
-def hr_analysis():
-    employee_name = get_employee_name()
-    greet_employee(employee_name)
-    employee_salary = get_employee_salary()
-    print(f"{employee_name} has a salary of {employee_salary}")
-    return employee_name, employee_salary
-
-
-def hr_decision(employee_name, employee_salary, employee_score,
-                threshold_score):  ## Bitte, dachte du wolltest die gleichen verwenden wie oben :) - Julian :D // danke für die Erklärung & zoorriiiiii
-    if employee_score < threshold_score:
-        print(
-            f"You are fired  dear {employee_name} with your salary {employee_salary} and your performance {employee_score} due to the threshold of {threshold_score} ")
-    else:
-        print(
-            f"You survived another month dear {employee_name} with your salary {employee_salary} and your performance {employee_score} ")
-
-
-def main():
-    employee_name, employee_salary = hr_analysis()
-    perfomance_score = float(input("performance_score?"))
-    threshold_score = 0.5
-    hr_decision(employee_name, employee_salary, perfomance_score, threshold_score)
-
-
-main()
-
+# %% Entwurf: Greeting adjective game (unfertig)
 
 def main():
     name = input("wie heißt duuu?").lower()
@@ -166,6 +134,8 @@ def main():
 
 main()
 
+
+# %% Fragment: Dashboard (Funktionen fehlen)
 
 def dashboard(user):
     print('== DASHBOARD ==')
@@ -185,5 +155,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-
-    
