@@ -1,4 +1,9 @@
-# https://app.masterschool.com/campus/notion/fcc3a2aa492b481db350ee4597f341a9
+"""Password checker – live session 03.12.2026 (Term 2).
+
+Instructor: Janu
+https://app.masterschool.com/campus/notion/fcc3a2aa492b481db350ee4597f341a9
+"""
+
 MIN_LENGTH = 8
 SYMBOLS = '!@#$%'
 MIN_DIGITS = 2

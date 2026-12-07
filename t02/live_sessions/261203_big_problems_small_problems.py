@@ -1,11 +1,11 @@
-#
-# Instructor: Janu
-# Lingeswaran(3.
-# Dez.
-# 2026, 14: 35)
-# https: // app.masterschool.com / campus / notion / fcc3a2aa492b481db350ee4597f341a9
-#
-#
+"""Big problems, small problems – live session 03.12.2026 (Term 2).
+
+Breaking a password check into small functions.
+https://app.masterschool.com/campus/notion/fcc3a2aa492b481db350ee4597f341a9
+"""
+
+
+# %% Janu Lingeswaran – Skizze: main() zuerst, Hilfsfunktionen danach
 
 def main():
     password = get_password()
@@ -20,11 +20,8 @@ def main():
         print("It is not a strong password.")
 
 
-# Alexander
-# Pohlmann(3.
-# Dez.
-# 2026, 14: 56)
-#
+# %% Alexander Pohlmann – vollständige Lösung
+
 SYMBOLS = "!@#$%"
 
 

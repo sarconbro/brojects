@@ -1,3 +1,8 @@
+"""Task manager – Welcome to PyCharm, live session 10.11.2026 (Term 2).
+
+Instructor: Thomas Sonntag
+"""
+
 # List to store tasks
 tasks = []
 

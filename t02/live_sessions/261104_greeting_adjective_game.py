@@ -1,3 +1,6 @@
+"""Greeting adjective game – live session 04.11.2026 (Term 2)."""
+
+
 def main():
     name = input("wie heißt duuu?").lower()
     tag = input("was ist heute für ein tag?").lower()
