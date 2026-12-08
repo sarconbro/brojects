@@ -28,7 +28,7 @@ t03/                  Term 3
 | --- | --- |
 | t01 | HTML & CSS, conditionals, functions, strings, debugging |
 | t02 | lists, loops, functions in depth, libraries, mutability, dictionaries, tuples, sets, image manipulation |
-| t03 | coding standards (PEP 8), exceptions, nested structures |
+| t03 | coding standards (PEP 8), exceptions, nested structures, external libraries |
 
 ## Projects
 
