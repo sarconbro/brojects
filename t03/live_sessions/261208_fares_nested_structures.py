@@ -28,7 +28,8 @@ for x, y, z in matrix:
     print(x, y, z)
 
 try:
-    for x, y in matrix:  # ValueError: jede Zeile hat 3 Werte, nicht 2
+    # ValueError: jede Zeile ist eine Liste mit 3 Werten, nicht 2
+    for x, y in matrix:
         print(x, y)
 except Exception as e:
     print(e)
@@ -42,33 +43,39 @@ matrix = [
     [7, 8, 9, 10, 11, 12],
     [13]
 ]
-
+print('---len(matrix)---')
 print(len(matrix))
 
-print('---')
 
-for list in matrix:
-    print(list)
+print('---for liste in matrix / print liste---')
+# Jedes Listenelement komplett in eigener Zeile
+for liste in matrix:
+    print(liste)
 
-print('---')
 
+print('---for liste in matrix: / total += len(liste) / print total---')
+# Alle Elemente in der Matrix zählen, auch wenn versch. lange Listen
 total = 0
 
-for num in matrix:
-    total += len(num)
+for liste in matrix:
+    total += len(liste)
 
 print(total)
 
-print('---')
 
-for list in matrix:
-    for num in list:
+print('---for liste in matrix: / for num in liste: / print(num, end=\' \')---')
+# Alle Elemente der Reihe nach durch die Listen ausgeben, aber in einer Zeile
+for liste in matrix:  # englisch: list
+    for num in liste:
         print(num, end=' ')
+print()
 
 # Muster, zum Beispiel für JSON
-for row in matrix:
-    for num in row:
+print('---for reihe in matrix: / for num in reihe: / print(num, end=\' \')---')
+for reihe in matrix:  # englisch: row
+    for num in reihe:
         print(num, end=' ')
+print()
 
 
 # %% 3 – Nested Structures: Dict in Dict
