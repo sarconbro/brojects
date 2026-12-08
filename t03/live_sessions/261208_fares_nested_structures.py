@@ -116,6 +116,7 @@ print(students_als_liste[1]['age'])
 
 
 # %% 5 – Übung: Durchschnittsnoten
+# https://app.masterschool.com/campus/notion/1d79418319f380ab8ff6d150e840e068
 # Aufgabe:
 # Deine Aufgabe ist es, ein Python-Programm zu schreiben, das die folgenden
 # Aufgaben ausführt:
@@ -152,6 +153,26 @@ student_details = {
     "Charlie": {"city": "Chicago", "grade_level": "Senior"}
 }
 
+
+def print_student_overview():
+    for i in range(len(student_info)):
+        name = student_info[i]['name']
+        age = student_info[i]['age']
+        grade_level = student_details[name]['grade_level']
+        average_grade = sum(student_grades[i]) / len(student_grades[i])
+
+        print(f'Student : {name}')
+        print(f'Age: {age}')
+        print(f'Average Grade:  {average_grade:.2f}')
+        print(f'Grade Level: {grade_level}')
+        print()
+
+
+print_student_overview()
+
+
+# %% 5 – Alternative: Musterlösung von Fares
+
 for i in range(len(student_info)):
     name = student_info[i]["name"]
     age = student_info[i]["age"]
@@ -168,7 +189,7 @@ for i in range(len(student_info)):
     print()
 
 
-# %% 5 – Bonus: Stadt des besten Schülers
+# %% 5 – Bonus: Stadt des besten Schülers (Musterlösung von Fares)
 # Aufgabe:
 # Aus welcher Stadt kommt der Schüler mit dem höchsten Notendurchschnitt?
 # Schreibe Code, der auch für neue Sets von Schülern funktioniert, nicht nur
@@ -180,7 +201,7 @@ best_average = 0
 best_student = None
 
 for i in range(len(student_info)):
-    name = student_info[i]["name"]
+    name = student_info[i]['name']
     grades = student_grades[i]
 
     average = sum(grades) / len(grades)
@@ -189,7 +210,7 @@ for i in range(len(student_info)):
         best_average = average
         best_student = name
 
-city = student_details[best_student]["city"]
+city = student_details[best_student]['city']
 
 print(f'Best Student: {best_student}')
 print(f'Average Grade: {best_average:.2f}')
