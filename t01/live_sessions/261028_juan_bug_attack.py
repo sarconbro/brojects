@@ -5,7 +5,7 @@ Finding bugs with print statements.
 """
 
 
-# %% 1 – Einfacher Taschenrechner
+#%% 1 – Einfacher Taschenrechner
 # Aufgabe:
 # Das folgende Programm ist eine einfache Taschenrechner-Funktion. Aber etwas
 # stimmt nicht – ich kann nicht teilen.
@@ -35,7 +35,7 @@ def simple_calculator(num1, num2, operation):
 simple_calculator(15, 3, '/')  # should be 5.0
 
 
-# %% 2 – Summe der Zahlen
+#%% 2 – Summe der Zahlen
 # Aufgabe:
 # Das folgende Programm nimmt eine Liste von Zahlen (Ganzzahlen) und gibt die
 # Gesamtsumme aller Zahlen zurück. Aber unser Testlauf scheint nicht zu
@@ -54,7 +54,7 @@ numbers = [1, 42, 7]
 sum_of_nums(numbers)  # should be 50; print nach oben in die Funktion
 
 
-# %% 3 – Altersklassifizierer
+#%% 3 – Altersklassifizierer
 # Aufgabe:
 # Das folgende Programm nimmt ein Alter und gibt eine Altersgruppe aus.
 # Allerdings scheint hier ein Fehler vorzuliegen. Warum druckt mein Programm
@@ -78,7 +78,7 @@ def age_group_classifier(age):
 age_group_classifier(67)  # should print Senior
 
 
-# %% 4 – Keine Leerzeichen
+#%% 4 – Keine Leerzeichen
 # Aufgabe:
 # Das folgende Programm wandelt einen Text (zum Beispiel „Hello world“) in
 # denselben Text ohne Leerzeichen um („HelloWorld“). Aber leider
@@ -102,7 +102,7 @@ text = "New Document"
 print(text_with_no_spaces(text))
 
 
-# %% 4 – Alternative A: pass
+#%% 4 – Alternative A: pass
 
 def text_with_no_spaces(sentence):
     new_text = ""
@@ -117,7 +117,7 @@ def text_with_no_spaces(sentence):
 print(text_with_no_spaces(text))
 
 
-# %% 4 – Alternative B: !=
+#%% 4 – Alternative B: !=
 
 def text_with_no_spaces(sentence):
     new_text = ""
@@ -130,7 +130,7 @@ def text_with_no_spaces(sentence):
 print(text_with_no_spaces(text))
 
 
-# %% 5 – Das Root-Verzeichnis ermitteln
+#%% 5 – Das Root-Verzeichnis ermitteln
 # Aufgabe:
 # In Linux könnte der vollständige Pfad zu einer Datei beispielsweise so
 # aussehen: /usr/bin/logs. Das bedeutet, dass das Root-Verzeichnis usr ist,
@@ -148,7 +148,7 @@ path = "/usr/bin/data"
 print(path_root_dir(path))
 
 
-# %% 6 – Zahlenprüfer
+#%% 6 – Zahlenprüfer
 # Aufgabe:
 # Meine Zahlenprüf-Funktion soll mir mitteilen, ob meine Zahl positiv,
 # negativ oder null ist. Aber irgendetwas stimmt nicht? Kannst du mir helfen?
@@ -167,7 +167,7 @@ def number_checker(num):
 print(number_checker(5))  # Expected output: Positive
 
 
-# %% 7 – Den Benutzer fragen
+#%% 7 – Den Benutzer fragen
 # Aufgabe:
 # Meine Funktion ask_user soll nach Erhalt eines "yes" vom Benutzer
 # fortfahren, aber das passiert nie. Warum erhalte ich immer dasselbe
@@ -187,7 +187,7 @@ def ask_user():
 ask_user()
 
 
-# %% 8 – Nukleare Familie
+#%% 8 – Nukleare Familie
 # Aufgabe:
 # Diese Funktion nimmt eine Liste von Familienmitgliedern als Argument. Sie
 # soll mir mitteilen, wie groß meine Familie ist. Ich erwarte, dass ich eine
@@ -212,7 +212,7 @@ result = family_size_classifier(my_family)
 print(result)  # should be medium-sized
 
 
-# %% 9 – Sind meine Wörter Anagramme?
+#%% 9 – Sind meine Wörter Anagramme?
 # Aufgabe:
 # Diese Funktion soll mir sagen, ob meine beiden Wörter Anagramme sind.
 # Allerdings stimmt etwas nicht.

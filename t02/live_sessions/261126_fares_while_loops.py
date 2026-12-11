@@ -6,7 +6,7 @@ Session: Iterating patterns with Lists
 Exercises: even number, four odd numbers, restaurant menu, e-mail check.
 """
 
-# %% 1 – Finde heraus, wann ein Benutzer eine gerade Zahl eingibt
+#%% 1 – Finde heraus, wann ein Benutzer eine gerade Zahl eingibt
 # Aufgabe:
 # Schreibe ein Programm, das den Benutzer wiederholt auffordert, eine Zahl
 # einzugeben. Beende das Programm, wenn der Benutzer eine gerade Zahl
@@ -17,7 +17,7 @@ while number % 2 != 0:
     number = int(input('Please enter a number to find out if it is even: '))
 
 
-# %% 1 – Alternative mit while True und break
+#%% 1 – Alternative mit while True und break
 
 while True:
     user_input = int(input('Enter a number: '))
@@ -26,7 +26,7 @@ while True:
     print('Work on that rookie numbers!')
 
 
-# %% 2 – Vier ungerade Zahlen
+#%% 2 – Vier ungerade Zahlen
 # Aufgabe:
 # Schreibe ein Programm, das den Benutzer wiederholt auffordert, Zahlen
 # einzugeben. Beende das Programm, wenn der Benutzer genau 4 ungerade
@@ -40,7 +40,7 @@ while odd_counter < 4:
 print('You gave in four odd numbers')
 
 
-# %% 3 – Restaurantmenü-Bestellung
+#%% 3 – Restaurantmenü-Bestellung
 # Aufgabe:
 # Ein Restaurantmenü enthält nur 3 Artikel: Fisch, Pommes und Brot.
 # Schreibe ein Programm, das den Benutzer wiederholt auffordert, eine
@@ -55,7 +55,7 @@ while order not in menu:
 print('Bestellung erfolgreich aufgegeben')
 
 
-# %% Bonus – Benutzername umwandeln
+#%% Bonus – Benutzername umwandeln
 # Aufgabe:
 # Schreibe ein Programm, das den Benutzer wiederholt nach seiner
 # E-Mail-Adresse fragt. Beende das Programm, wenn die E-Mail-Adresse

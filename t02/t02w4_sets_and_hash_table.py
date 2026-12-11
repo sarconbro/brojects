@@ -1,14 +1,14 @@
 """Sets and hash tables (Term 2, week 4)."""
 
 
-# %% 1.1 – What is a Set?
+#%% 1.1 – What is a Set?
 # Aufgabe:
 # Create a variable called my_set and assign it to a set with 5 numbers.
 
 my_set = {1, 2, 3, 4, 5}
 
 
-# %% 2.1 – Set Basics
+#%% 2.1 – Set Basics
 # Aufgabe:
 # Given the set my_set, follow the instructions in the comments.
 
@@ -27,7 +27,7 @@ my_set.clear()
 print(my_set)
 
 
-# %% 3 – Common Use Cases: Duplikate entfernen
+#%% 3 – Common Use Cases: Duplikate entfernen
 # Aufgabe:
 # Remove the duplicates from the array original_list and store in the
 # variable unique_list. Make sure unique_list is a list.
@@ -39,7 +39,7 @@ unique_list = list(original_set)
 print(unique_list)
 
 
-# %% 3 – Common Use Cases: Membership Testing
+#%% 3 – Common Use Cases: Membership Testing
 
 venomous_snakes = {"viper", "cobra", "mamba"}
 test_snake = "python"
@@ -50,7 +50,7 @@ else:
     print(f"It's safe to play with {test_snake} :-)")
 
 
-# %% 3.1 – is_friendly
+#%% 3.1 – is_friendly
 # Aufgabe:
 # Complete the function is_friendly that returns True if the insect is in
 # the friendly_insects set and False if it is not.
@@ -62,7 +62,7 @@ def is_friendly(insect):
     return insect in friendly_insects
 
 
-# %% 3.3 – has_duplicates
+#%% 3.3 – has_duplicates
 # Aufgabe:
 # Given a list of animals, use a set to check if there are duplicates in the
 # list. Assign the result to the variable has_duplicates.
@@ -72,7 +72,7 @@ has_duplicates = len(animals) != len(set(animals))
 print(has_duplicates)
 
 
-# %% 5.1 – Set Operations: union
+#%% 5.1 – Set Operations: union
 # Aufgabe:
 # Find the union of the four sets and assign it to the variable union_set.
 
@@ -85,7 +85,7 @@ union_set = set_1.union(set_2, set_3, set_4)
 print(union_set)
 
 
-# %% 6.1 – Chapter Assessment: unique_visitors
+#%% 6.1 – Chapter Assessment: unique_visitors
 # Aufgabe:
 # You want to count the number of unique visitors to your website. Given the
 # following list of website visit ids, create a collection with only unique
@@ -98,7 +98,7 @@ unique_visitors = set(website_visitors)
 print(unique_visitors)
 
 
-# %% 6.4 – Chapter Assessment: Dating-Website
+#%% 6.4 – Chapter Assessment: Dating-Website
 # Aufgabe:
 # You have created a dating website and want to match people based on their
 # interests. Given an individual ("main_person") and two options
@@ -126,7 +126,7 @@ else:
     print("Both options are equally good")
 
 
-# %% 6.5 – Chapter Assessment: unique_nominations
+#%% 6.5 – Chapter Assessment: unique_nominations
 # Aufgabe:
 # When nominating a candidate for an election, a voter can write in any
 # name. Only one nomination is needed for a candidate to appear on the
@@ -148,7 +148,7 @@ unique_nominations = set(poll_a).union(poll_b, poll_c)
 print(unique_nominations)
 
 
-# %% 7 – Hash Tables (Beispiel aus dem Kurs)
+#%% 7 – Hash Tables (Beispiel aus dem Kurs)
 # When you add an element to a set, the set uses the element's hash function
 # to create a key and store the element at that key. This works fine for
 # immutable types as Python knows how to hash them by default.

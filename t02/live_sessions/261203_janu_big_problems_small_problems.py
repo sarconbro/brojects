@@ -6,7 +6,7 @@ https://app.masterschool.com/campus/notion/fcc3a2aa492b481db350ee4597f341a9
 """
 
 
-# %% Janu Lingeswaran – Skizze: main() zuerst, Hilfsfunktionen danach
+#%% Janu Lingeswaran – Skizze: main() zuerst, Hilfsfunktionen danach
 
 def main():
     password = get_password()
@@ -21,7 +21,7 @@ def main():
         print("It is not a strong password.")
 
 
-# %% Alexander Pohlmann – vollständige Lösung
+#%% Alexander Pohlmann – vollständige Lösung
 
 SYMBOLS = "!@#$%"
 

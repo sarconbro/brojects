@@ -11,7 +11,7 @@ Drafts at the end are unfinished and do not run as is.
 
 
 
-# %% masterlib und random
+#%% masterlib und random
 
 import random
 import masterlib
@@ -30,7 +30,7 @@ print(masterlib.sum_of_digits(11111111111111111111111))
 print(masterlib.sum_of_nums(1,2,3,4))
 
 
-# %% datetime
+#%% datetime
 
 import datetime as dt
 
@@ -46,7 +46,7 @@ print(d_since_birth.days)
 #print(calc)
 
 
-# %% Median
+#%% Median
 
 from statistics import median
 
@@ -67,7 +67,7 @@ def find_median(grades):
 print(find_median(grades))
 
 
-# %% Lee: Wochentag und Stunden
+#%% Lee: Wochentag und Stunden
 
 import datetime as dt
 
@@ -79,7 +79,7 @@ timedelta = dt.datetime.now() - lee_birthdate
 print(f'{timedelta.seconds / 60} hours since Lee was born.')
 
 
-# %% add und append
+#%% add und append
 
 def add(a,b):
     total = a+b
@@ -95,7 +95,7 @@ print(my_list.append(99))
 print(my_list)
 
 
-# %% Entwurf: Employee check (unfertig)
+#%% Entwurf: Employee check (unfertig)
 # Fertige Version: live_sessions/261118_nenad_employee_check.py
 
 # def check_if_fired(name, salary, performance, thresh=0.5)
@@ -140,7 +140,7 @@ def main():
 main()
 
 
-# %% Entwurf: Greeting adjective game (unfertig)
+#%% Entwurf: Greeting adjective game (unfertig)
 
 def main():
     name = input("wie heißt duuu?").lower()
@@ -155,7 +155,7 @@ def main():
 main()
 
 
-# %% Fragment: Dashboard (Funktionen fehlen)
+#%% Fragment: Dashboard (Funktionen fehlen)
 
 def dashboard(user):
     print('== DASHBOARD ==')

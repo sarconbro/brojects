@@ -3,7 +3,7 @@
 """
 
 
-# %% String Methods – Case Insensitive Comparison
+#%% String Methods – Case Insensitive Comparison
 
 def are_strings_equal(string1, string2):
     if string1.lower() == string2.lower():
@@ -17,7 +17,7 @@ are_strings_equal("Titanic", "titanic")  # Should print: Equal
 are_strings_equal("Titanic", "Bla")  # Should print: Not equal
 
 
-# %% String Methods – Find and Remove Letters
+#%% String Methods – Find and Remove Letters
 
 def remove_first_letter_occurrences(string):
     return string.replace(string[0], "")
@@ -28,7 +28,7 @@ result = remove_first_letter_occurrences("titanic")
 print(result)  # Should print: ianic
 
 
-# %% String Methods – Counting Words
+#%% String Methods – Counting Words
 
 def count_words(sentence):
         return sentence.count(" ") + 1
@@ -38,7 +38,7 @@ num_words = count_words("The Titanic was a luxury British steamship")
 print(f"Number of words is: {num_words}")  # Should print: 7
 
 
-# %% String Immutability – A Buggy Program
+#%% String Immutability – A Buggy Program
 
 def replace_spaces(sentence):
     return sentence.replace(" ", "_")
@@ -49,7 +49,7 @@ replace_spaces(sentence)
 print(f"Modified sentence: {replace_spaces(sentence)}")
 
 
-# %% String Immutability – Fix the Alien Message
+#%% String Immutability – Fix the Alien Message
 
 def translate_punctuation(message):
     exclamation = message.replace("∆", "!")  # replace exclamation marks
@@ -58,7 +58,7 @@ def translate_punctuation(message):
     return translation
 
 
-# %% String Immutability – Case Inverter
+#%% String Immutability – Case Inverter
 
 def invert_case(text):
     return text.swapcase()
@@ -69,7 +69,7 @@ new_text = invert_case(text_input)
 print(new_text)
 
 
-# %% String Immutability – Email Username
+#%% String Immutability – Email Username
 # Aufgabe:
 # extract username in front of @
 
@@ -78,7 +78,7 @@ def extract_username(email):
     return email_split[0]
 
 
-# %% The "in" Keyword – File Extension Remover
+#%% The "in" Keyword – File Extension Remover
 
 def remove_extension(filename):
     if "." in filename:
@@ -93,7 +93,7 @@ clean_filename = remove_extension(filename)
 print(clean_filename)
 
 
-# %% The "in" Keyword – Email Checker
+#%% The "in" Keyword – Email Checker
 
 def valid_email(email):
     if "@" in email and "." in email and len(email) > 5:
@@ -102,7 +102,7 @@ def valid_email(email):
         print("Invalid Email")
 
 
-# %% The "in" Keyword – Does it contain Vowels
+#%% The "in" Keyword – Does it contain Vowels
 
 def has_vowels(word):
     if ("a" in word or "e" in word or "i" in word or "o" in word
@@ -112,7 +112,7 @@ def has_vowels(word):
         print("No")
 
 
-# %% The "in" Keyword – Letter in the First Half
+#%% The "in" Keyword – Letter in the First Half
 
 def in_first_half(word, char):
     if char in word[:len(word)//2]:

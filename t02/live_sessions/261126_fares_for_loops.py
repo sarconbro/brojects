@@ -11,7 +11,7 @@ average grade, 5 km run.
 
 
 
-# %% Säcke voller Gold
+#%% Säcke voller Gold
 
 sacks = [2.33, 4.1, 8.5, 6.66, 2.4]
 total_gold = 0
@@ -21,7 +21,7 @@ for s in sacks:
 print(total_gold)
 
 
-# %% Die Flucht
+#%% Die Flucht
 
 sacks = [2.33, 4.1, 8.5, 6.66, 2.4]
 total = 0
@@ -31,7 +31,7 @@ for s in sacks:
 print(total)
 
 
-# %% Pechsträhne
+#%% Pechsträhne
 
 necklaces = [12, 13, 22, 18, 13, 10, 30, 15, 13, 12]
 
@@ -42,7 +42,7 @@ for necklace in necklaces:
 print(f"Pechsträhne: {badluck}")
 
 
-# %% Häufige Namen
+#%% Häufige Namen
 
 names = ["Emma", "Felix", "Henry", "Linn", "Lina", "Felix", "Hannah",
          "Noah", "Marie", "Leon"]
@@ -64,7 +64,7 @@ print(
 )
 
 
-# %% Lagerhaus
+#%% Lagerhaus
 
 boxes = [8, 4, 6]
 total_boxes = (boxes[0] + (boxes[0] * boxes[1])
@@ -72,7 +72,7 @@ total_boxes = (boxes[0] + (boxes[0] * boxes[1])
 print(f'There is a total of {total_boxes} boxes.')
 
 
-# %% Lagerhaus – Alternative mit Schleife
+#%% Lagerhaus – Alternative mit Schleife
 
 boxes = [8, 4, 6]
 total_boxes = 0
@@ -83,7 +83,7 @@ for box in boxes:
 print(total_boxes)
 
 
-# %% Lagerhaus – Alternative mit benannten Ebenen
+#%% Lagerhaus – Alternative mit benannten Ebenen
 
 boxes = [8, 4, 6]
 large_boxes = boxes[0]
@@ -93,7 +93,7 @@ total_boxes = large_boxes + medium_boxes + small_boxes
 print(total_boxes)
 
 
-# %% Durchschnittsnote
+#%% Durchschnittsnote
 # Kürzer: total += grade
 
 grades = [1.0, 2.1, 1.5, 3.0, 1.0, 1.2, 3.5, 1.0]
@@ -107,7 +107,7 @@ average = sum / len(grades)
 print(f"Durchschnitt: {average}")
 
 
-# %% Bonus – 5km-Lauf
+#%% Bonus – 5km-Lauf
 
 times = [31.3, 29.8, 29.4, 30.3, 28.9, 29.4]
 fastest = 0

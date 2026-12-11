@@ -8,7 +8,7 @@ https://academy.masterschool.com/ns/books/published/swe/ManipulatingImages/7-Exe
 
 
 
-# %% 7.1
+#%% 7.1
 # Aufgabe:
 # Fix 4 syntax errors in the code below so that it correctly sets the red in
 # all pixels to 0.
@@ -33,7 +33,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.2
+#%% 7.2
 # Aufgabe:
 # The code below makes the image have a green-blue tint. Change 1 thing in
 # order to make it have a red tint instead.
@@ -55,7 +55,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.3
+#%% 7.3
 # Aufgabe:
 # Fix the indention below to correctly set the red to the green, the green to
 # the blue, and the blue to the red.
@@ -87,7 +87,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.4
+#%% 7.4
 # Aufgabe:
 # Fix the 5 errors in the code, so that the Red pixels get the value of the
 # green, the green get the value of blue, and the blue get the value of the
@@ -115,7 +115,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.5
+#%% 7.5
 # Aufgabe:
 # Fill in the missing code on lines 9, 12, and 18 below to set the red to half
 # the original value in all pixels in the picture.
@@ -143,7 +143,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.6
+#%% 7.6
 # Aufgabe:
 # Complete the code in order to set the blue value to an eighth of the green
 # value plus an eighth of the red value.
@@ -169,7 +169,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.7
+#%% 7.7
 # Aufgabe:
 # Fix the indention in the code below so that it correctly increases the red in
 # each pixel in the picture by 1.5.
@@ -197,7 +197,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.8
+#%% 7.8
 # Aufgabe:
 # This code is supposed to make the picture completely black; however, it is
 # taking forever when it should only take a few seconds. Fix the code (without
@@ -226,7 +226,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.9
+#%% 7.9
 # Aufgabe:
 # Fix the code below to correctly set the green and blue values to 0.75 times
 # their current values.
@@ -254,7 +254,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.10
+#%% 7.10
 # Aufgabe:
 # The code below sets all the pixels to half their original values with one for
 # loop. Change the code so it uses 2 for loops that utilize the range function
@@ -283,7 +283,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.11
+#%% 7.11
 # Aufgabe:
 # Change the following code to set the red to 0 for all pixels in the left half
 # of the picture.
@@ -312,7 +312,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.12
+#%% 7.12
 # Aufgabe:
 # The code below makes the whole image have a blue-green tint. Change the code
 # so that it makes an only blue tint in the bottom left corner.
@@ -337,7 +337,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.13
+#%% 7.13
 # Aufgabe:
 # Change the code below to set the red value in the pixels in the bottom half
 # of the picture to 0.
@@ -366,7 +366,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.14
+#%% 7.14
 # Aufgabe:
 # The code below makes the whole image seem red. Change it, so that only every
 # 5 pixels get changed, so that it will look like a red grid.
@@ -390,7 +390,7 @@ for x in range(0, img.getWidth(), 5):
     img.draw(win)
 
 
-# %% 7.15
+#%% 7.15
 # Aufgabe:
 # Change the following code into a procedure to keep only the green values in
 # all pixels in a picture.
@@ -418,7 +418,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.16
+#%% 7.16
 # Aufgabe:
 # A grayscale picture is when the red, green, and blue value of a pixel are all
 # equal to the average of the original pixel value. Write the code to turn the
@@ -454,7 +454,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.17
+#%% 7.17
 # Aufgabe:
 # Define a procedure to negate an image. See Image_Negate_Quarter from Chapter
 # 11 section 7 for how to create a negative of an image. Pass the image to the
@@ -489,7 +489,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.18
+#%% 7.18
 # Aufgabe:
 # Write code that takes the top half of an image and replicates it in the
 # bottom half.
@@ -518,7 +518,7 @@ win = ImageWin(img.getWidth(), img.getHeight())
 img.draw(win)
 
 
-# %% 7.19
+#%% 7.19
 # Aufgabe:
 # Write a procedure to mirror an image from left to right around a vertical
 # line in the middle of the image. Pass the image to the procedure. Do the
@@ -548,7 +548,7 @@ img.draw(win)
 mirror_left_to_right(img)
 
 
-# %% 7.20
+#%% 7.20
 # Aufgabe:
 # Write code that flips the image across a horizontal line.
 

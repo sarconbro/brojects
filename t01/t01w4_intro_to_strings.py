@@ -1,7 +1,7 @@
 """Intro to strings – code challenges (Term 1, week 4)."""
 
 
-# %% Underline it!
+#%% Underline it!
 
 def underline_print(text):
     print(text)
@@ -12,7 +12,7 @@ text = input("Enter your text: ")
 underline_print(text)
 
 
-# %% Which is longer?
+#%% Which is longer?
 
 def which_is_longer(str1, str2):
     if len(str1) < len(str2):
@@ -26,7 +26,7 @@ def which_is_longer(str1, str2):
 which_is_longer("123", "321")
 
 
-# %% Right Aligned
+#%% Right Aligned
 # Aufgabe:
 # Fill remaining space from 20 characters with *
 
@@ -39,7 +39,7 @@ text = input("Enter a word: ")
 align_right(text)
 
 
-# %% Finding the Middle Character
+#%% Finding the Middle Character
 
 def middle_character(word):
     length = len(word)
@@ -50,7 +50,7 @@ word = input("Please enter an odd length word: ")
 middle_character(word)
 
 
-# %% First and Last
+#%% First and Last
 
 def first_and_last(word):
     print(f'First character: {word[0]}, Last character: {word[-1]}')
@@ -60,7 +60,7 @@ text = input("Enter a word: ")
 first_and_last(text)
 
 
-# %% Are First and Last Equal?
+#%% Are First and Last Equal?
 
 def first_and_last_equal(text):
     if text[0] == text[-1]:
@@ -73,7 +73,7 @@ text = input("Enter a word: ")
 first_and_last_equal(text)
 
 
-# %% First Half and Second Half
+#%% First Half and Second Half
 
 def first_half_second_half(text):
     length = len(text)
@@ -85,7 +85,7 @@ def first_half_second_half(text):
 first_half_second_half("Dinosaur")  # Should print: Dino and saur
 
 
-# %% Domain Extractor
+#%% Domain Extractor
 # Aufgabe:
 # https://www.example.com
 
@@ -93,7 +93,7 @@ def extract_domain(dot_com):
     return (dot_com[12:-4])
 
 
-# %% Conditional Slicing
+#%% Conditional Slicing
 # Aufgabe:
 # some names have an underscore in front
 
@@ -104,7 +104,7 @@ def clean_name(name):
         return name
 
 
-# %% Dollar to Yuan
+#%% Dollar to Yuan
 
 def convert_to_yuan(dollar:str):
     get_int_dollar = int(dollar[:-1])

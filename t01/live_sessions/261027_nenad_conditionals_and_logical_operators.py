@@ -4,7 +4,7 @@ Instructor: Nenad Kalicanin
 """
 
 
-# %% 1 – Altersklasse
+#%% 1 – Altersklasse
 
 def altersklasse(age):
     if age < 13:
@@ -20,7 +20,7 @@ def altersklasse(age):
 altersklasse(70)
 
 
-# %% 2 – Login
+#%% 2 – Login
 
 def login(username, password):
     if " " in username or " " in password:

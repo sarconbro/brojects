@@ -8,7 +8,7 @@ Boolean functions: classwork with Erik Hölzel, 17.11.2026.
 
 
 
-# %% 0 – combine
+#%% 0 – combine
 
 def combine(my_list):
     return ''.join(my_list)
@@ -17,7 +17,7 @@ def combine(my_list):
 print(combine(['a', 'b', 'c', 'd', 'e']))
 
 
-# %% 1 – get_max
+#%% 1 – get_max
 # Aufgabe:
 # A function called get_max that returns the maximum value in a list of
 # numbers.
@@ -29,7 +29,7 @@ def get_max(my_list):
 print(get_max([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]))
 
 
-# %% 2 – only_unique
+#%% 2 – only_unique
 # Aufgabe:
 # A function called only_unique that gets a list and returns it without
 # duplicates.
@@ -41,7 +41,7 @@ def only_unique(my_list):
 print(only_unique([1, 2, 2, 3, 3, 4, 4, 5, 5]))
 
 
-# %% 3 – starts_with
+#%% 3 – starts_with
 # Aufgabe:
 # A function called starts_with that checks if a string starts with another
 # string.
@@ -55,7 +55,7 @@ def starts_with(string, prefix):
 print(starts_with('Hello World', 'Hello'))
 
 
-# %% 4 – factorial
+#%% 4 – factorial
 # Aufgabe:
 # A function called factorial to calculate the factorial of a number.
 
@@ -73,7 +73,7 @@ def factorial(n):
 print(factorial(5))
 
 
-# %% 4 – Alternative mit math
+#%% 4 – Alternative mit math
 # Lazar hat math importiert, das ist keine built-in function – ein bisschen
 # geschummelt :D
 
@@ -87,7 +87,7 @@ def factorial(n):
 print(factorial(5))
 
 
-# %% 5 – all_equal
+#%% 5 – all_equal
 # Aufgabe:
 # A function called all_equal that checks if all items of a list are
 # identical.
@@ -103,7 +103,7 @@ print(all_equal([1, 2, 3, 4]))
 print(all_equal(['5, 5, 5, 5']))
 
 
-# %% 6 – is_all_above_100
+#%% 6 – is_all_above_100
 
 def is_all_above_100(numbers):
     for number in numbers:
@@ -112,7 +112,7 @@ def is_all_above_100(numbers):
     return True
 
 
-# %% Boolean Functions 1 – contains_dot
+#%% Boolean Functions 1 – contains_dot
 # Aufgabe:
 # Does the string contain at least one dot (".")?
 
@@ -120,7 +120,7 @@ def contains_dot(string):
     return '.' in string
 
 
-# %% Boolean Functions 2 – contains_only_dollars
+#%% Boolean Functions 2 – contains_only_dollars
 # Aufgabe:
 # Does the string contain only dollars ("$")?
 
@@ -130,7 +130,7 @@ def contains_only_dollars(string):
     return True
 
 
-# %% Boolean Functions 3 – is_every_number_between_10_and_20
+#%% Boolean Functions 3 – is_every_number_between_10_and_20
 # Aufgabe:
 # Is every number on a list lower than 20 but higher than 10?
 

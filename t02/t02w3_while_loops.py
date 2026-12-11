@@ -3,7 +3,7 @@
 """
 
 
-# %% 1 – Intro: Indefinite Iterations
+#%% 1 – Intro: Indefinite Iterations
 
 n = 5
 while n > 0:
@@ -12,7 +12,7 @@ while n > 0:
 print('Blastoff!')
 
 
-# %% 2 – for-Schleife als while-Schleife: Vorgabe
+#%% 2 – for-Schleife als while-Schleife: Vorgabe
 # Aufgabe:
 # Below, we've provided a for loop that sums all the elements of list1.
 # Write code that accomplishes the same task, but instead uses a while loop.
@@ -26,7 +26,7 @@ for item in list1:
     total = total + item
 
 
-# %% 2 – for-Schleife als while-Schleife: Lösung
+#%% 2 – for-Schleife als while-Schleife: Lösung
 
 list1 = [8, 3, 4, 5, 6, 7, 9]
 
@@ -36,7 +36,7 @@ while list1:
     total += list1.pop()
 
 
-# %% 3 – Listener Loop Basic Structure
+#%% 3 – Listener Loop Basic Structure
 
 num = 0
 while num != 100:
@@ -46,7 +46,7 @@ while num != 100:
 print("Finally! you've entered 100!")
 
 
-# %% 4.1 – Listener Loop: länger als 20 Zeichen
+#%% 4.1 – Listener Loop: länger als 20 Zeichen
 # Aufgabe:
 # Write a program that asks the user to input strings, and stops once the
 # user entered a string longer than 20 characters.
@@ -61,7 +61,7 @@ if __name__ == "__main__":
     main()
 
 
-# %% 4.2 – Listener Loop: quit oder stop
+#%% 4.2 – Listener Loop: quit oder stop
 # Aufgabe:
 # Write a program that asks the user to input strings, and stops once the
 # user entered "quit" or "stop".
@@ -77,7 +77,7 @@ if __name__ == '__main__':
     main()
 
 
-# %% 4.3 – Listener Loop: fünf gerade Zahlen
+#%% 4.3 – Listener Loop: fünf gerade Zahlen
 # Aufgabe:
 # Write a program that asks the user to input numbers, and stops once 5 even
 # numbers were typed. We've create a variable called counter to help you
@@ -96,7 +96,7 @@ if __name__ == '__main__':
     main()
 
 
-# %% 5 – Validating Input
+#%% 5 – Validating Input
 # Aufgabe:
 # Write a function that asks the user to choose a password. The password has
 # to be longer than 10 characters. The program uses an input validation
@@ -119,7 +119,7 @@ if __name__ == "__main__":
     main()
 
 
-# %% 6 – Using a Boolean Loop Variable
+#%% 6 – Using a Boolean Loop Variable
 # Aufgabe:
 # Rewrite the function get_and_validate_password() from last chapter, using
 # the boolean variable pattern. Validate that the chosen password is:
@@ -154,7 +154,7 @@ if __name__ == "__main__":
     main()
 
 
-# %% 8.1 – Break and Continue: break
+#%% 8.1 – Break and Continue: break
 # Aufgabe:
 # Add a break statement in the while loop, so that it terminates the loop
 # once the user enters a number bigger than 100.
@@ -177,7 +177,7 @@ if __name__ == "__main__":
     main()
 
 
-# %% 8.2 – Break and Continue: Beispiel
+#%% 8.2 – Break and Continue: Beispiel
 
 n = 0
 while True:
@@ -189,7 +189,7 @@ while True:
     print(n)  # 1, 2, 3, 4, 6, 7, 8 – 5 wird übersprungen, vor 9 ist Schluss
 
 
-# %% 8.3 – Break and Continue: Domains
+#%% 8.3 – Break and Continue: Domains
 
 domains = ["cnn.com", "website.net", "whatismyip.com", "example.net"]
 
@@ -201,7 +201,7 @@ for domain in domains:
     print(f"Domain: {domain}")
 
 
-# %% 9.1 – Chapter Assessment: Zähler bis 20
+#%% 9.1 – Chapter Assessment: Zähler bis 20
 # Aufgabe:
 # Create a while loop that has a counter from 1 to 20 (inclusive).
 # If the value of the counter is divisible by 5, just skip it using
@@ -216,7 +216,7 @@ while counter < 20:
     print(counter)
 
 
-# %% 9.2 – Chapter Assessment: until_stop
+#%% 9.2 – Chapter Assessment: until_stop
 # Aufgabe:
 # Write a function, until_stop, that gets a list of strings as the
 # parameter. In the function, use a while loop to return a sublist of the
@@ -250,7 +250,7 @@ print(until_stop(list1))
 print(until_stop(list2))
 
 
-# %% 9.3 – Chapter Assessment: Listener mit Zeichen- und Wortzahl
+#%% 9.3 – Chapter Assessment: Listener mit Zeichen- und Wortzahl
 # Aufgabe:
 # Write a program that implements a listener pattern, and asks for input
 # from the user constantly. For every string entered, it displays the length

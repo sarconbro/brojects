@@ -4,7 +4,7 @@ Exercises: change a list, change a string, combine both.
 """
 
 
-# %% Challenge 1 – Lists
+#%% Challenge 1 – Lists
 # Aufgabe:
 # Create a list named original_list with at least 5 elements (e.g., numbers,
 # strings, or a mix of both).
@@ -24,7 +24,7 @@ original_list[2:4] = [40, 50]
 print('4. slice changed list: ', original_list)
 
 
-# %% Challenge 2 – Strings
+#%% Challenge 2 – Strings
 # Aufgabe:
 # Create a string named original_string with at least 6 characters.
 # 1. Print the original string.
@@ -45,7 +45,7 @@ original_string = original_string[:6] + 'abcd' + original_string[11:]
 print('4. slice changed string: ', original_string)
 
 
-# %% Challenge 3 – Bonus: Combine Both
+#%% Challenge 3 – Bonus: Combine Both
 # Aufgabe:
 # Combine the concepts of lists and strings:
 # a. Create a list of strings where each element is a word.

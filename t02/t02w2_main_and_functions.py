@@ -4,7 +4,7 @@ Exercises: discount on a list of prices, price plus tax and change.
 """
 
 
-# %% 1 – Rabatt auf eine Liste von Preisen
+#%% 1 – Rabatt auf eine Liste von Preisen
 
 def get_prices_and_percent_from_user():
     get_prices = input("Please enter the prices separated by commas: ")
@@ -42,7 +42,7 @@ def main1():
 main1()
 
 
-# %% 2 – Preis plus Steuer und Wechselgeld
+#%% 2 – Preis plus Steuer und Wechselgeld
 
 def get_price_and_amount():
     input_price = input("Please enter the price: ")

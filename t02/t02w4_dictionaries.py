@@ -1,7 +1,7 @@
 """Dictionaries – operations, methods, iteration (Term 2, week 4)."""
 
 
-# %% 3.2 – Dictionary Operations
+#%% 3.2 – Dictionary Operations
 # Aufgabe:
 # Update the value for "Phelps" in the dictionary swimmers to include his
 # medals from the Rio Olympics by adding 5 to the current value (Phelps will
@@ -17,7 +17,7 @@ del swimmers['Lochte']
 swimmers['Phelps'] += 5
 
 
-# %% 4.4 – Dictionary Methods
+#%% 4.4 – Dictionary Methods
 # Aufgabe:
 # We have a dictionary with the events that Italy has won medals in, and the
 # number of medals they have won for each event. Assign to the variable
@@ -30,7 +30,7 @@ medal_events = {'Shooting': 7, 'Fencing': 4, 'Judo': 2, 'Swimming': 3,
 events = list(medal_events.keys())
 
 
-# %% 5 – dict-4-4
+#%% 5 – dict-4-4
 # Aufgabe:
 # What is printed by the following statements?
 
@@ -42,7 +42,7 @@ for key in mydict:
 print(total)
 
 
-# %% 5.1 – Iterating over Dictionaries: keys
+#%% 5.1 – Iterating over Dictionaries: keys
 # Aufgabe:
 # Using this dictionary of Italy medals and the keys method, count the total
 # number of medals that Italy has won, and store the result into a variable
@@ -56,7 +56,7 @@ for event in medal_events.keys():
     total_medals += medal_events[event]
 
 
-# %% 6.1 – Iterating over Dictionaries: values
+#%% 6.1 – Iterating over Dictionaries: values
 # Aufgabe:
 # Once more, please count the total number of medals that Italy has won, and
 # store the result into a variable called total_medals. But this time, do
@@ -69,7 +69,7 @@ for medals in medal_events.values():
     total_medals += medals
 
 
-# %% 6.2 – Iterating over Dictionaries: items
+#%% 6.2 – Iterating over Dictionaries: items
 # Aufgabe:
 # In the following dictionary you can see the numbers of medals the UK have
 # won in each field, separated to Men and Women categories. Please count the
@@ -94,7 +94,7 @@ for event, medal in uk_medals.items():
     continue
 
 
-# %% 9.1 – Chapter Assessment: student_info
+#%% 9.1 – Chapter Assessment: student_info
 # Aufgabe:
 # A school has decided to use a Python dictionary to keep track of
 # information about a student. In this dict, the keys are the field names
@@ -113,7 +113,7 @@ student_info['age'] = 17
 student_info['city'] = 'Brighton'
 
 
-# %% 9.2 – Chapter Assessment: golds
+#%% 9.2 – Chapter Assessment: golds
 # Aufgabe:
 # The dictionary golds contains information about how many gold medals each
 # country won in the 2016 Olympics. Using dictionary iteration, print an
@@ -131,7 +131,7 @@ for country, gold_count in golds.items():
     print(f'{country} - {gold_count} Medals')
 
 
-# %% 9.3 – Chapter Assessment: US_medals
+#%% 9.3 – Chapter Assessment: US_medals
 # Aufgabe:
 # Provided is a dictionary called US_medals which has the first 70 metals
 # that the United States has won in 2016, and in which category they have
@@ -149,7 +149,7 @@ for category, medal_count in US_medals.items():
         print(category)
 
 
-# %% 9.4 – Chapter Assessment: freq
+#%% 9.4 – Chapter Assessment: freq
 # Aufgabe:
 # Create a dictionary, freq, that saves each character in the string str1 as
 # the key, and the value is the frequency of the letter as the value.
@@ -163,7 +163,7 @@ for char in str1:
     freq[char] += 1
 
 
-# %% 9.5 – Chapter Assessment: freq_brands
+#%% 9.5 – Chapter Assessment: freq_brands
 # Aufgabe:
 # Provided is a list of car brands that were spotted on a single street.
 # Create a dictionary, freq_brands, the cars as keys and the frequency in the

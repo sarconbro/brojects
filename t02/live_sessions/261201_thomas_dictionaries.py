@@ -5,7 +5,7 @@ https://app.masterschool.com/campus/notion/1d29418319f3801d8125cb85201a0d54
 """
 
 
-# %% Übung 1: Kino-Manager 🍿
+#%% Übung 1: Kino-Manager 🍿
 # Aufgabe:
 # Du erstellst ein Programm für ein Kino und musst ein Dictionary erstellen, um
 # die Filme und deren Ticketpreise zu speichern.
@@ -36,7 +36,7 @@ for movie, price in movies_prices.items():
     print(f'{movie} - ${price}')
 
 
-# %% Übung 2: Kino-Manager - Die Rückkehr 🎬
+#%% Übung 2: Kino-Manager - Die Rückkehr 🎬
 # Aufgabe:
 # Erweitere nun dein Kino-Manager-Programm, indem du einige Funktionen
 # hinzufügst, um es interaktiver und dynamischer zu gestalten.
@@ -69,7 +69,7 @@ def add_movie(title, price):
 '''
 
 
-# %% Übung 3: Notenrechner für Schüler 📊
+#%% Übung 3: Notenrechner für Schüler 📊
 # Aufgabe:
 # Du baust einen Notenverfolger für Schüler. Die Namen der Schüler sind die
 # Schlüssel und die Notenlisten die Werte.
@@ -104,7 +104,7 @@ student_grades = {
 }
 
 
-# %% Live-Demo: Dictionaries (Telefonbuch)
+#%% Live-Demo: Dictionaries (Telefonbuch)
 
 telefonbuch = {
    "Meier":   324234,

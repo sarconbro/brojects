@@ -6,7 +6,7 @@ Exercises: name printer, vowel counter, passed or failed.
 """
 
 
-# %% 1 – Namensdrucker
+#%% 1 – Namensdrucker
 
 names = ["Anna", "Bob", "Charlie", "David", "Eva"]
 
@@ -22,7 +22,7 @@ def list_of_names(names):
 list_of_names(names)
 
 
-# %% 2 – Vokalzähler
+#%% 2 – Vokalzähler
 
 def vokalzaehler(text):
     vokale = ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U"]
@@ -37,7 +37,7 @@ def vokalzaehler(text):
 vokalzaehler("jkuhsjnlgmuh")
 
 
-# %% 3 – Bestanden oder nicht bestanden (noch nicht fertig)
+#%% 3 – Bestanden oder nicht bestanden (noch nicht fertig)
 
 def calculate_total_score(noten):
     total_score = 0

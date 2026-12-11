@@ -4,7 +4,7 @@ Result: 100/100
 """
 
 
-# %% 1 – Extract Area Code
+#%% 1 – Extract Area Code
 # Aufgabe:
 # Write a function called extract_area_code.
 # The function will expect one parameter: phone_number, a string containing a
@@ -15,7 +15,7 @@ def extract_area_code(phone_number):
     return phone_number[1:4]
 
 
-# %% 2 – Price with Tax 2
+#%% 2 – Price with Tax 2
 # Aufgabe:
 # In a certain country, only items that cost more than $100 are taxed. The tax
 # rate is 15%.
@@ -31,7 +31,7 @@ def add_tax(price: float):  # price of item in dollar
         return price
 
 
-# %% 3 – Count First Letter
+#%% 3 – Count First Letter
 # Aufgabe:
 # Write a function called count_first_letter.
 # The function will expect one parameter: text, a string containing the text to
@@ -46,7 +46,7 @@ def count_first_letter(text):
 print(count_first_letter("alaska"))
 
 
-# %% 4 – Reformat Birthdate
+#%% 4 – Reformat Birthdate
 # Aufgabe:
 # After moving from Europe to the US, Jane found herself constantly struggling
 # with date formats. She decided to write a simple program to automatically
@@ -65,7 +65,7 @@ def reformat_date(date: str):
 print(reformat_date("12-25-2021"))
 
 
-# %% 5 – Pass or Fail
+#%% 5 – Pass or Fail
 # Aufgabe:
 # As part of a university course, students were required to take two exams.
 # To successfully complete the course, students needed to fulfill two
@@ -88,7 +88,7 @@ def has_passed(grade1, grade2):
 print(has_passed(60, 80))
 
 
-# %% 6 – Sentence, Period.
+#%% 6 – Sentence, Period.
 # Aufgabe:
 # The editor of a local newspaper has a recurring problem - the reporters hand
 # in articles and forget to add a period at the end of the sentences.
@@ -105,7 +105,7 @@ def period_adder(sentence):
     return f"{sentence}."
 
 
-# %% 7 – Currency Converter Pro
+#%% 7 – Currency Converter Pro
 # Aufgabe:
 # Let’s create a currency converter that can handle two directions of
 # conversion: EUR (€) to USD ($) and vice versa.
@@ -133,7 +133,7 @@ def convert(price: str):
 print(convert("$110"))
 
 
-# %% 8 – Leap Year
+#%% 8 – Leap Year
 # Aufgabe:
 # A leap year is a special year that contains an additional day. It’s used to
 # keep our calendar in alignment with the Earth's revolutions around the Sun.

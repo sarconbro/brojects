@@ -19,7 +19,7 @@ t03/                  Term 3
   and week.
 - **`YYMMDD_instructor_topic.py`** – code from a live session on that date.
 - Each exercise file starts with a docstring (topic, term, week or date) and
-  is split into `# %%` cells, one per exercise, with the full task text as a
+  is split into `#%%` cells, one per exercise, with the full task text as a
   comment. In PyCharm or VS Code every cell can be run on its own.
 
 ## Topics

@@ -6,7 +6,7 @@ Install with: uv pip install <name>
 """
 
 
-# %% Intro – random: nächstes Reiseziel
+#%% Intro – random: nächstes Reiseziel
 
 import random
 
@@ -16,7 +16,7 @@ winner = random.choice(destinations)
 print(f'Das nächste Ziel ist: {winner}')
 
 
-# %% Intro – rich: farbige Ausgabe
+#%% Intro – rich: farbige Ausgabe
 
 import random
 
@@ -31,7 +31,7 @@ winner = random.choice(destinations)
 console.print(f'Das nächste Ziel ist: [bold green]{winner}[/bold green]')
 
 
-# %% Intro – matplotlib: Balkendiagramm
+#%% Intro – matplotlib: Balkendiagramm
 
 import matplotlib.pyplot as plt
 
@@ -45,7 +45,7 @@ plt.ylabel('note')
 plt.show()
 
 
-# %% 1 – Dadjokes
+#%% 1 – Dadjokes
 # Aufgabe:
 # Gehe auf PyPi.org und suche das Python-Modul „dadjokes“. Informiere dich,
 # wie du das Modul installieren kannst, und installiere es in deinem
@@ -61,7 +61,7 @@ dadjoke = Dadjoke()
 print(dadjoke.joke)
 
 
-# %% 2 – Faker
+#%% 2 – Faker
 # Aufgabe:
 # Gehe auf PyPi.org und suche das Python-Modul „faker“. Informiere dich, wie
 # das Modul installiert wird, und installiere es in deinem
@@ -85,7 +85,7 @@ print(fake.address())
 #  Cartwrightshire, SC 88120-6700'
 
 
-# %% 3 – Dadjokes und Faker kombinieren
+#%% 3 – Dadjokes und Faker kombinieren
 # Aufgabe:
 # Versuche, Code aus beiden Bibliotheken zu verwenden, um einige
 # interessante Ausgabebefehle zu erstellen.
@@ -102,12 +102,14 @@ dadjoke = Dadjoke()
 
 name = fake.name()
 adresse = fake.address()
+joke = dadjoke.joke
 
-print(f'{name} wohnt in {adresse}. {name}s Lieblingswitz ist: '
-      f'"{dadjoke.joke}" und damit wird nicht wirklich Geschmack bewiesen.')
+print(f'{name} wohnt in {adresse}. ')
+print(f'{name}s Lieblingswitz ist: "{joke}")')
+print(f'Damit hat {name} nicht wirklich Geschmack bewiesen.')
 
 
-# %% 3 – Alternative: Musterlösung von Fares
+#%% 3 – Alternative: Musterlösung von Fares
 
 from dadjokes import Dadjoke
 from faker import Faker
@@ -136,7 +138,7 @@ print(f"{name} wohnt hier: {address_one_line}.")
 print(f"Der Lieblingswitz von {name} lautet: „{joke}“")
 
 
-# %% 4 – Extra: essential_generators
+#%% 4 – Extra: essential_generators
 # Aufgabe:
 # Versuche doch einmal, einige der anderen Bibliotheken zu nutzen, über die
 # wir heute gesprochen haben: essential_generators, pytube, matplotlib,
@@ -149,7 +151,7 @@ gen = DocumentGenerator()
 print(gen.email())
 
 
-# %% 4 – Extra: pytube (Beispiel aus der Dokumentation)
+#%% 4 – Extra: pytube (Beispiel aus der Dokumentation)
 
 from pytube import YouTube
 

@@ -6,7 +6,7 @@ dicts.
 """
 
 
-# %% 1 – Matrix: Zugriff und Entpacken
+#%% 1 – Matrix: Zugriff und Entpacken
 
 matrix = [
     [1, 2, 3],
@@ -35,7 +35,7 @@ except Exception as e:
     print(e)
 
 
-# %% 2 – Matrix mit unterschiedlich langen Zeilen
+#%% 2 – Matrix mit unterschiedlich langen Zeilen
 
 matrix = [
     [1, 2, 3],
@@ -78,7 +78,7 @@ for reihe in matrix:  # englisch: row
 print()
 
 
-# %% 3 – Nested Structures: Dict in Dict
+#%% 3 – Nested Structures: Dict in Dict
 
 students = {
     'Alice': {
@@ -96,7 +96,7 @@ print(students['Alice']['age'])
 print(students['Bob']['grade'])
 
 
-# %% 4 – Dicts in einer Liste
+#%% 4 – Dicts in einer Liste
 
 students_als_liste = [
     {
@@ -115,7 +115,7 @@ print(students_als_liste[0])
 print(students_als_liste[1]['age'])
 
 
-# %% 5 – Übung: Durchschnittsnoten
+#%% 5 – Übung: Durchschnittsnoten
 # https://app.masterschool.com/campus/notion/1d79418319f380ab8ff6d150e840e068
 # Aufgabe:
 # Deine Aufgabe ist es, ein Python-Programm zu schreiben, das die folgenden
@@ -171,7 +171,7 @@ def print_student_overview():
 print_student_overview()
 
 
-# %% 5 – Alternative: Musterlösung von Fares
+#%% 5 – Alternative: Musterlösung von Fares
 
 for i in range(len(student_info)):
     name = student_info[i]["name"]
@@ -189,7 +189,7 @@ for i in range(len(student_info)):
     print()
 
 
-# %% 5 – Bonus: Stadt des besten Schülers (Musterlösung von Fares)
+#%% 5 – Bonus: Stadt des besten Schülers (Musterlösung von Fares)
 # Aufgabe:
 # Aus welcher Stadt kommt der Schüler mit dem höchsten Notendurchschnitt?
 # Schreibe Code, der auch für neue Sets von Schülern funktioniert, nicht nur

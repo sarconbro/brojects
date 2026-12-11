@@ -1,7 +1,7 @@
 """Lists – code challenges (Term 2, week 1)."""
 
 
-# %% 1 – Try it yourself
+#%% 1 – Try it yourself
 # Aufgabe:
 # Create a new list and store it in a variable named items.
 # The list should contain three elements - a string, followed by a float,
@@ -13,7 +13,7 @@ items = ['bird', 1.56, 120]
 print(items)
 
 
-# %% 2 – Crew Members
+#%% 2 – Crew Members
 # Aufgabe:
 # Create a list named titanic_crew that contains the names "Captain Smith",
 # "Mr. Murdoch", and "Mr. Lightoller".
@@ -25,7 +25,7 @@ titanic_crew = ['Captain Smith', 'Mr. Murdoch', 'Mr. Lightoller']
 print(titanic_crew[2])
 
 
-# %% 3 – My Top fruits
+#%% 3 – My Top fruits
 # Aufgabe:
 # Below is a code with a pre-defined list, representing a person's favorite
 # fruits ranked from most to least favorite.
@@ -38,7 +38,7 @@ print(f"My list contains a total of {len(top_fruits)} fruits. \n"
       f"My least loved fruit is: {top_fruits[-1]}")
 
 
-# %% 4 – Double or Nothing
+#%% 4 – Double or Nothing
 # Aufgabe:
 # Create a function named double_or_nothing that accepts a list as a
 # parameter.
@@ -62,7 +62,7 @@ def double_or_nothing(list1):
 print(double_or_nothing([1, 2, 3, 'a', 'b', 'c']))
 
 
-# %% 5 – Remove ends
+#%% 5 – Remove ends
 # Aufgabe:
 # Write a function, remove_ends, that accepts a list as input and returns a
 # new list with the first and last elements removed.
@@ -81,7 +81,7 @@ names = ['Jack', 'Rose', 'Cal']
 print(remove_ends(names))
 
 
-# %% 6 – Combine and Double
+#%% 6 – Combine and Double
 # Aufgabe:
 # Create a function combine_and_double that takes two lists as input.
 # The function combines the two lists and then duplicates all the elements.
@@ -101,7 +101,7 @@ list2 = ['Tommy', 'Kylie']
 print(combine_and_double(list1, list2))
 
 
-# %% 7 – Try it Yourself: classes
+#%% 7 – Try it Yourself: classes
 # Aufgabe:
 # Create a list called classes with these strings: "First Class",
 # "Second Class", "Third Class", "Crew".
@@ -119,7 +119,7 @@ classes.insert(0, "Luxury Class")
 print(classes)
 
 
-# %% 8 – Smart append
+#%% 8 – Smart append
 # Aufgabe:
 # Write a function smart_append that takes two parameters - a list and a
 # value (of any type).
@@ -145,7 +145,7 @@ value = 4
 print(smart_append(list, value))
 
 
-# %% 9 – Head and Tail
+#%% 9 – Head and Tail
 # Aufgabe:
 # Write a function called head_tail that expects a list as a parameter.
 # The function checks if the first and last item of the list are equal.
@@ -163,7 +163,7 @@ print(head_tail([1, 2, 3, 1]))  # Head and tail should be removed
 print(head_tail([1, 2, 3, 3]))  # Should stay the same
 
 
-# %% 10 – Add or Remove fruit
+#%% 10 – Add or Remove fruit
 # Aufgabe:
 # Let's create a small user interface for modifying a list of fruits.
 # Write a program that asks the user to choose between addition and removal
