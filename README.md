@@ -34,8 +34,8 @@ t03/                  Term 3
 
 | Repository | Description |
 | --- | --- |
-| [movie_database](https://github.com/sarconbro/movie_database) | movie database with search, statistics and histogram |
-| [romeo_and_juliet](https://github.com/sarconbro/romeo_and_juliet) | text analysis of Romeo and Juliet |
-| [goldbach_refactoring](https://github.com/sarconbro/goldbach_refactoring) | refactoring a Goldbach conjecture program |
-| [codio_exercises](https://github.com/sarconbro/codio_exercises) | smaller Codio exercises |
+| [movie-database](https://github.com/sarconbro/movie-database) | movie database with search, statistics and histogram |
+| [romeo-and-juliet](https://github.com/sarconbro/romeo-and-juliet) | text analysis of Romeo and Juliet |
+| [goldbach-refactoring](https://github.com/sarconbro/goldbach-refactoring) | refactoring a Goldbach conjecture program |
+| [codio-exercises](https://github.com/sarconbro/codio-exercises) | smaller Codio exercises |
 | [todo-app](https://github.com/sarconbro/todo-app) | Flask to-do app, restructured from a flat project |
