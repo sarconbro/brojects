@@ -10,3 +10,8 @@ __pycache__/
 
 # Nur lokal: Vortragsmaterial, nicht Teil des Lehrplans
 t01/261029_romik_chrome_extension/
+
+# Dateien zu Live Session, nicht auf GitHub: 261214_can_files_classwork.py
+t03/live_sessions/261214_can_files/pulp_fiction.txt
+t03/live_sessions/261214_can_files/the_wolf.txt
+t03/live_sessions/261214_can_files/imdb_top_1000.csv
