@@ -25,6 +25,15 @@ t03/                  Term 3
   is split into `#%%` cells, one per exercise, with the full task text as a
   comment. In PyCharm or VS Code every cell can be run on its own.
 
+## Setup
+
+Requires [uv](https://docs.astral.sh/uv/), which also installs the right Python version.
+
+```bash
+uv sync
+uv run <file>.py
+```
+
 ## Topics
 
 | Term | Topics |
