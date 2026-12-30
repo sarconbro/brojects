@@ -50,4 +50,5 @@ uv run <file>.py
 | [romeo-and-juliet](https://github.com/sarconbro/romeo-and-juliet) | text analysis of Romeo and Juliet |
 | [goldbach-refactoring](https://github.com/sarconbro/goldbach-refactoring) | refactoring a Goldbach conjecture program |
 | [codio-exercises](https://github.com/sarconbro/codio-exercises) | smaller Codio exercises |
+| [titanic](https://github.com/sarconbro/titanic) | command line interface for exploring ship data |
 | [todo-app](https://github.com/sarconbro/todo-app) | Flask to-do app, restructured from a flat project |
