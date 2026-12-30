@@ -40,7 +40,7 @@ uv run <file>.py
 | --- | --- |
 | t01 | HTML & CSS, conditionals, functions, strings, debugging |
 | t02 | lists, loops, functions in depth, libraries, mutability, dictionaries, tuples, sets, image manipulation |
-| t03 | coding standards (PEP 8), exceptions, nested structures, external libraries, reading and writing files, file system (`os`), logging, JSON |
+| t03 | coding standards (PEP 8), exceptions, nested structures, external libraries, reading and writing files, file system (`os`), logging, JSON, debugging |
 
 ## Projects
 
